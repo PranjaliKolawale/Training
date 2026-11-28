@@ -468,7 +468,7 @@ FROM production.product
 WHERE Name NOT LIKE 'M%';
 ```
 
-### PostgreSQL - BETWEEN operator
+### PostgreSQL - BETWEEN Operator
 The BETWEEN operator in PostgreSQL is used to filter rows where a column value falls within a specified range. The range is inclusive, meaning both the starting and ending values are included in the result.
 
 - Can be used with numeric, text and date values.
@@ -763,6 +763,7 @@ SET Name = EXCLUDED.Name
 WHERE ProductCategory.Name <> EXCLUDED.Name;
 ```
 
+
 ### PostgreSQL - Transactions
 A PostgreSQL transaction groups one or more SQL statements (such as INSERT, UPDATE, DELETE and SELECT) into a single unit of work. It ensures that either all operations are completed successfully or none of them are applied, helping maintain data consistency and integrity.
 
@@ -948,7 +949,7 @@ ALTER TABLE FK_Practice.BusinessEntityAddress
 ADD CONSTRAINT FK_BusinessEntity
 FOREIGN KEY (BusinessEntityID)
 REFERENCES FK_Practice.BusinessEntity (BusinessEntityID);
-``
+```
 
 2. Add Foreign Key – AddressID
 ```
@@ -1286,6 +1287,7 @@ UNIQUE index in PostgreSQL ensures that all values in the indexed column (or com
 1. Create a UNIQUE Index on a Single Column
 2. Create a UNIQUE Index on Multiple Columns
 3. Insert a Duplicate Value
+
 
 
 
