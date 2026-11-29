@@ -38,7 +38,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 - Geographic Information Systems (GIS): Handles spatial and location-based data using PostGIS.
 - Web Applications: Powers dynamic websites and web services.
 
-###PostgresSQL - Database
+### PostgresSQL - Database
 Creating a database in PostgreSQL allows users to store, organize and manage related data in a separate database environment.
 
 - Supports multiple databases on one server.
