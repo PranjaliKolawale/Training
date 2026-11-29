@@ -8,6 +8,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 
 ##### Data Types of PostgreSQL
 | Category | Data Types | Description |
+|----------|------------|-------------|
 | Numeric Types | Integer, BIG INT, DECIMAL | Store numeric values |
 | Character Types |	VARCHAR, TEXT |	Store text and strings |
 | Date and Time Types |	DATE, TIMESTAMP | Store date and time values |
