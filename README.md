@@ -1,9 +1,42 @@
 # PostgreSQL
 
-[PostgreSQL](#postgresql)
+## Table of Contents
+
+- [PostgreSQL Overview](#postgresql-overview)
+- [Database](#postgresql---database)
+- [Alter Database](#postgresql-alter-database)
+- [Data Types](#postgresql-data-types)
+- [SELECT](#postgresql---select)
+- [ORDER BY](#postgresql---order-by-clause)
+- [WHERE](#postgresql---where-clause)
+- [FETCH](#postgresql---fetch-clause)
+- [IN Operator](#postgresql---in-operator)
+- [HAVING](#postgresql---having-clause)
+- [GROUP BY](#postgresql---group-by-clause)
+- [LIKE](#postgresql---like-operator)
+- [BETWEEN](#postgresql---between-operator)
+- [CREATE TABLE](#postgresql---create-table)
+- [SELECT INTO](#postgresql---select-into)
+- [ALTER TABLE](#postgresql---alter-table)
+- [INSERT](#postgresql---insert)
+- [UPDATE](#postgresql---update-statement)
+- [DELETE](#postgresql---delete-statement)
+- [Upsert](#postgresql---upsert-statement)
+- [Transactions](#postgresql---transactions)
+- [COMMIT](#postgresql-commit-command)
+- [Primary Key](#postgresql---primary-key)
+- [Foreign Key](#postgresql---foreign-key)
+- [CHECK Constraint](#postgresql---check-constraint)
+- [UNIQUE Constraint](#postgresql---unique-constraint)
+- [NOT NULL Constraint](#postgresql---not-null-constraint)
+- [JOINS](#joins)
+- [Functions](#functions)
+- [Triggers and Stored Procedures](#store-procedures)
+- [Indexes](#create-index)
+- [Unique Index](#unique-index)
 
 <details open>
-<summary>PostgreSQL Overview</summary>
+<summary><h2 id="postgresql-overview">PostgreSQL Overview</h2></summary>
 
 Postgresql is an open-source relational database management system (RDBMS) that stores and manages data in structured tables using SQL.
 
@@ -47,9 +80,8 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 </details>
 
 <details>
-<summary>Database and Data Types</summary>
+<summary><h2>PostgresSQL - Database</h2></summary>
 
-### PostgresSQL - Database
 Creating a database in PostgreSQL allows users to store, organize and manage related data in a separate database environment.
 
 - Supports multiple databases on one server.
@@ -65,7 +97,11 @@ CREATE DATABASE mydatabase;
 pg_restore -U postgres -d dvdrental C:\Users\sample_database\dvdrental.tar
 ```
 
-### PostgresSQL Alter Database
+</details>
+
+<details>
+<summary><h2>PostgresSQL Alter Database</h2></summary>
+
 PostgreSQL ALTER DATABASE command modifies the properties of an existing database, such as its name, owner, configuration settings or connection limits. It helps administrators manage and update database settings without recreating the database.
 
 - Modifies database properties and settings.
@@ -94,75 +130,5 @@ SET TABLESPACE tablespace_name;
 ALTER DATABASE database_name
 CONNECTION LIMIT limit;
 ```
-
-### PostgreSQL Data Types
-1. Numeric Type
-| Name | Description |
-|------|-------------|
-| smallint | 2-byte integer |
-| integer | 4-byte integer |
-| bigint | 8-byte integer |
-| decimal(p,s) | Exact numeric value with precision and scale |
-| numeric(p,s) | Exact numeric value with precision and scale |
-| real | 4-byte floating-point number |
-| double precision | 8-byte floating-point number |
-| serial | Auto-incrementing integer |
-| bigserial| Auto-incrementing large integer |
-
-2. Monetary Type
-| Name | Description |
-|------|-------------|
-| money| Fixed-point type used for storing currency values. |
-
-3. Character Types
-| Name| Description |
-|-----|-------------|
-| char(n) | Fixed-length character type. |
-| varchar(n) | Variable-length character type with a maximum length of n. |
-| text| Variable-length character type with no specific length limit. |
-
-4. Binary Types
-| Name | Description |
-|------|-------------|
-| bytea | Stores binary data as a byte array. |
-
-5. Date/Time Types
-| Name | Description |
-|------|-------------|
-| date | Stores calendar dates. |
-| time | Stores time of day. |
-| timestamp | Stores date and time without time zone. |
-| timestamptz | Stores date and time with time zone. |
-| interval | Represents a span of time. |
-
-6. Boolean Types
-| Name | Description |
-|------|-------------|
-| boolean | Stores true, false or NULL values. |
-
-7. Enumerated Types
-| Name | Description |
-|------|-------------|
-| enum | User-defined type with a fixed set of values. |
-
-8. Geometric Types
-| Name | Description |
-|------|-------------|
-| point| Represents a point in 2D space. |
-| line | Represents an infinite line. |
-| lseg | Represents a line segment. |
-| box | Represents a rectangular box. |
-| path | Represents an open or closed path. |
-| polygon | Represents a polygon. |
-
-9. Other Data Types
-| Name | Description |
-|------|-------------|
-| UUID | Stores 128-bit universally unique identifiers. |
-| JSON | Stores JSON data as text. |
-| JSONB | Stores JSON data in binary-optimized format. |
-| INET | Stores IPv4 or IPv6 addresses. |
-| CIDR | Stores network blocks. |
-| MACADDR | Stores MAC addresses. |
 
 </details>
