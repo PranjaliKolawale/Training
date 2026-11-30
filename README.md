@@ -96,12 +96,12 @@ CONNECTION LIMIT limit;
 | real | 4-byte floating-point number |
 | double precision | 8-byte floating-point number |
 | serial | Auto-incrementing integer |
-| bigserial| Auto-incrementing large integer |
+| bigserial | Auto-incrementing large integer |
 
 2. Monetary Type
 | Name | Description |
 |------|-------------|
-| money| Fixed-point type used for storing currency values. |
+| money | Fixed-point type used for storing currency values. |
 
 3. Character Types
 | Name| Description |
