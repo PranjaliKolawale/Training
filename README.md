@@ -7,8 +7,8 @@ Handles relational, JSON, array, and custom data types efficiently.
 Used by banking, e-commerce, healthcare, and enterprise applications to manage large volumes of data securely.
 
 ##### Data Types of PostgreSQL
-| Category | Data Types |
-|----------|------------|
+| Category | Data Types | Description |
+|----------|------------|-------------|
 | Numeric Types | Integer, BIG INT, DECIMAL | Store numeric values |
 | Character Types |	VARCHAR, TEXT |	Store text and strings |
 | Date and Time Types |	DATE, TIMESTAMP | Store date and time values |
