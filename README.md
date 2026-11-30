@@ -87,7 +87,7 @@ CONNECTION LIMIT limit;
 ### PostgreSQL Data Types
 1. Numeric Type
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | smallint | 2-byte integer |
 | integer | 4-byte integer |
 | bigint | 8-byte integer |
@@ -100,19 +100,19 @@ CONNECTION LIMIT limit;
 
 2. Monetary Type
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | money | Fixed-point type used for storing currency values. |
 
 3. Character Types
 | Name| Description |
-|-----|-------------|
+|-----|-------------| 
 | char(n) | Fixed-length character type. |
 | varchar(n) | Variable-length character type with a maximum length of n. |
 | text| Variable-length character type with no specific length limit. |
 
 4. Binary Types
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | bytea | Stores binary data as a byte array. |
 
 5. Date/Time Types
@@ -126,17 +126,17 @@ CONNECTION LIMIT limit;
 
 6. Boolean Types
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | boolean | Stores true, false or NULL values. |
 
 7. Enumerated Types
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | enum | User-defined type with a fixed set of values. |
 
 8. Geometric Types
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | point| Represents a point in 2D space. |
 | line | Represents an infinite line. |
 | lseg | Represents a line segment. |
@@ -146,7 +146,7 @@ CONNECTION LIMIT limit;
 
 9. Other Data Types
 | Name | Description |
-|------|-------------|
+|------|-------------| 
 | UUID | Stores 128-bit universally unique identifiers. |
 | JSON | Stores JSON data as text. |
 | JSONB | Stores JSON data in binary-optimized format. |
