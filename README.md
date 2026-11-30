@@ -1,6 +1,6 @@
 ## Git & Github Commands
 
-### A.Basic Git Commands
+### A. Basic Git Commands
 1. git --version: Displays the installed Git versions.
 2. git config: Configures git username, email and other settings.
 3. git init: Initializes a new Git repository.
