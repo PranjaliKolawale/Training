@@ -85,74 +85,85 @@ CONNECTION LIMIT limit;
 ```
 
 ### PostgreSQL Data Types
-1. Numeric Type
+
+1. Numeric Types
+
 | Name | Description |
-|------|-------------| 
-| smallint | 2-byte integer |
-| integer | 4-byte integer |
-| bigint | 8-byte integer |
-| decimal(p,s) | Exact numeric value with precision and scale |
-| numeric(p,s) | Exact numeric value with precision and scale |
-| real | 4-byte floating-point number |
-| double precision | 8-byte floating-point number |
-| serial | Auto-incrementing integer |
-| bigserial | Auto-incrementing large integer |
+|---|---|
+| `smallint` | 2-byte integer |
+| `integer` | 4-byte integer |
+| `bigint` | 8-byte integer |
+| `decimal(p,s)` | Exact numeric value with precision and scale |
+| `numeric(p,s)` | Exact numeric value with precision and scale |
+| `real` | 4-byte floating-point number |
+| `double precision` | 8-byte floating-point number |
+| `serial` | Auto-incrementing integer |
+| `bigserial` | Auto-incrementing large integer |
 
 2. Monetary Type
+
 | Name | Description |
-|------|-------------| 
-| money | Fixed-point type used for storing currency values. |
+|---|---|
+| `money` | Fixed-point type used for storing currency values |
 
 3. Character Types
-| Name| Description |
-|-----|-------------| 
-| char(n) | Fixed-length character type. |
-| varchar(n) | Variable-length character type with a maximum length of n. |
-| text| Variable-length character type with no specific length limit. |
+
+| Name | Description |
+|---|---|
+| `char(n)` | Fixed-length character type |
+| `varchar(n)` | Variable-length character type with a maximum length of n |
+| `text` | Variable-length character type with no specific length limit |
 
 4. Binary Types
+
 | Name | Description |
-|------|-------------| 
-| bytea | Stores binary data as a byte array. |
+|---|---|
+| `bytea` | Stores binary data as a byte array |
 
 5. Date/Time Types
+
 | Name | Description |
-|------|-------------|
-| date | Stores calendar dates. |
-| time | Stores time of day. |
-| timestamp | Stores date and time without time zone. |
-| timestamptz | Stores date and time with time zone. |
-| interval | Represents a span of time. |
+|---|---|
+| `date` | Stores calendar dates |
+| `time` | Stores time of day |
+| `timestamp` | Stores date and time without time zone |
+| `timestamptz` | Stores date and time with time zone |
+| `interval` | Represents a span of time |
 
 6. Boolean Types
+
 | Name | Description |
-|------|-------------| 
-| boolean | Stores true, false or NULL values. |
+|---|---|
+| `boolean` | Stores true, false or NULL values |
 
 7. Enumerated Types
+
 | Name | Description |
-|------|-------------| 
-| enum | User-defined type with a fixed set of values. |
+|---|---|
+| `enum` | User-defined type with a fixed set of values |
 
 8. Geometric Types
+
 | Name | Description |
-|------|-------------| 
-| point| Represents a point in 2D space. |
-| line | Represents an infinite line. |
-| lseg | Represents a line segment. |
-| box | Represents a rectangular box. |
-| path | Represents an open or closed path. |
-| polygon | Represents a polygon. |
+|---|---|
+| `point` | Represents a point in 2D space |
+| `line` | Represents an infinite line |
+| `lseg` | Represents a line segment |
+| `box` | Represents a rectangular box |
+| `path` | Represents an open or closed path |
+| `polygon` | Represents a polygon |
 
 9. Other Data Types
+
 | Name | Description |
-|------|-------------| 
-| UUID | Stores 128-bit universally unique identifiers. |
-| JSON | Stores JSON data as text. |
-| JSONB | Stores JSON data in binary-optimized format. |
-| INET | Stores IPv4 or IPv6 addresses. |
-| CIDR | Stores network blocks. |
-| MACADDR | Stores MAC addresses. |
+|---|---|
+| `UUID` | Stores 128-bit universally unique identifiers |
+| `JSON` | Stores JSON data as text |
+| `JSONB` | Stores JSON data in binary-optimized format |
+| `INET` | Stores IPv4 or IPv6 addresses |
+| `CIDR` | Stores network blocks |
+| `MACADDR` | Stores MAC addresses |
+
 
 ### PostgreSQL - SELECT
 The SELECT statement in PostgreSQL is used to retrieve data from one or more tables. It allows you to fetch specific columns or all columns.
