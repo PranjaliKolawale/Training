@@ -16,7 +16,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 | JSON Types | JSON, JSONB | Store JSON documents |
 
 <details>
-<summary>### Working PostgreSQL</summary>
+<summary><h3>Working PostgreSQL</h3></summary>
 - Stores data in tables using a row-based structure.
 - Uses a relational model to manage and organize data.
 - Records transactions in write-ahead logs (WAL) for durability and recovery.
@@ -24,7 +24,8 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 - Ensures data cosistency, reliability and high performance.
 </details>
 
-### Why choose PostgreSQL over other SQL Databases.
+<details>
+<summary><h3>Why choose PostgreSQL over other SQL Databases.</h3></summary>
 - Open source and Free: PostgreSQL is completely free to use and has a strong developer community.
 - Advanced SQL Support: Supports complex queries, joins, subqueries, views stored procedures and triggers.
 - Acid Compliance: Ensure reliable and secure transactions with data integrity.
@@ -32,13 +33,16 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 - Extensible: User can create custom functions, data types and extensions.
 - High Performance: Optimized for handling large datasets and complex workloads.
 - Multi-Language Support: Works with popular programming languages such as Python, Java, C/C++, C#, Node.js, Go, Ruby, Perl and Tcl.
+</details>
 
-### Applications
+<details>
+<summary><h3>Applications</h3></summary>
 - Enterprise Application: Used in large business system requiring realiability.
 - Data Analytics and Warehousing: Stores and processes large volumes of data for analysis.
 - Financial Systems: Supports Banking and Financial applications with strong transaction management.
 - Geographic Information Systems (GIS): Handles spatial and location-based data using PostGIS.
 - Web Applications: Powers dynamic websites and web services.
+</details>
 
 ### PostgresSQL - Database
 Creating a database in PostgreSQL allows users to store, organize and manage related data in a separate database environment.
