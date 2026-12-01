@@ -15,12 +15,14 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 | Boolean Type | Boolean | Store TRUE, FALSE or NULL |
 | JSON Types | JSON, JSONB | Store JSON documents |
 
-### Working PostgreSQL
+<details>
+<summary>### Working PostgreSQL</summary>
 - Stores data in tables using a row-based structure.
 - Uses a relational model to manage and organize data.
 - Records transactions in write-ahead logs (WAL) for durability and recovery.
 - Employs Multi-Version concurrency control (MVCC) to handle concurrent transactions.
 - Ensures data cosistency, reliability and high performance.
+</details>
 
 ### Why choose PostgreSQL over other SQL Databases.
 - Open source and Free: PostgreSQL is completely free to use and has a strong developer community.
