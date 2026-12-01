@@ -44,7 +44,8 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 - Web Applications: Powers dynamic websites and web services.
 </details>
 
-### PostgresSQL - Database
+<details>
+<summary><h3><PostgresSQL - Database/h3></summary>
 Creating a database in PostgreSQL allows users to store, organize and manage related data in a separate database environment.
 
 - Supports multiple databases on one server.
@@ -59,8 +60,10 @@ CREATE DATABASE mydatabase;
 ```
 pg_restore -U postgres -d dvdrental C:\Users\sample_database\dvdrental.tar
 ```
+</details>
 
-### PostgresSQL Alter Database
+<details>
+<summary><h3>PostgresSQL Alter </h3></summary>
 PostgreSQL ALTER DATABASE command modifies the properties of an existing database, such as its name, owner, configuration settings or connection limits. It helps administrators manage and update database settings without recreating the database.
 
 - Modifies database properties and settings.
@@ -89,8 +92,10 @@ SET TABLESPACE tablespace_name;
 ALTER DATABASE database_name
 CONNECTION LIMIT limit;
 ```
+</details>
 
-### PostgreSQL Data Types
+<details>
+<summary><h3>PostgreSQL Data Types</h3></summary>
 
 1. Numeric Types
 
@@ -169,9 +174,10 @@ CONNECTION LIMIT limit;
 | `INET` | Stores IPv4 or IPv6 addresses |
 | `CIDR` | Stores network blocks |
 | `MACADDR` | Stores MAC addresses |
+</details>
 
-
-### PostgreSQL - SELECT
+<details>
+<summary><h3>PostgreSQL - SELECT</h3></summary>
 The SELECT statement in PostgreSQL is used to retrieve data from one or more tables. It allows you to fetch specific columns or all columns.
 
 - Supports filtering with the WHERE clause.
@@ -213,8 +219,10 @@ SELECT book_title, price FROM books WHERE price > 600;
 ```
 SELECT * FROM books ORDER BY price DESC;
 ```
+</details>
 
-### PostgreSQL - ORDER BY Clause
+<details> 
+<summary><h3>PostgreSQL - ORDER BY Clause</h3></summary>
 ```
 CREATE TABLE Product (
     ProductID SERIAL PRIMARY KEY,
@@ -265,7 +273,10 @@ FROM Production.Product
 ORDER BY ListPrice DESC
 LIMIT 5;
 ```
-### PostgreSQL - WHERE Clause
+</details>
+
+<details>
+<summary><h3>PostgreSQL - WHERE Clause</h3></summary>
 The WHERE clause in PostgreSQL is used to filter rows based on a specified condition. It returns only the records that satisfy the condition, making it easier to retrieve specific data from a table.
 
 - Can be used with SELECT, UPDATE and DELETE statements.
@@ -297,8 +308,10 @@ UPDATE production.product
 SET ListPrice = 1500
 WHERE ProductID = 1;
 ```
+</details>
 
-### PostgreSQL - FETCH Clause
+<details>
+<summary><h3>PostgreSQL - FETCH Clause</h3></summary>
 The PostgreSQL FETCH clause is an essential feature for controlling and managing the number of rows returned in our SQL queries. It provides a standardized approach for limiting results, similar to the LIMIT clause but with more flexibility and compatibility across different database systems.
 
 1. Fetching the First 10 Rows
@@ -313,8 +326,10 @@ LIMIT 10;
 SELECT * FROM Product
 OFFSET 5;
 ```
+</details>
 
-### PostgreSQL - IN operator
+<details> 
+    <summary><h3>PostgreSQL - IN operator</h3></summary>
 The IN operator in PostgreSQL is used to check whether a value matches any value in a specified list. It provides a simple way to compare a column against multiple values without using multiple OR conditions.
 
 - Can be used with SELECT, UPDATE and DELETE statements.
@@ -331,8 +346,10 @@ WHERE ProductID IN (1, 3, 5);
 SELECT * FROM production.product
 WHERE ListPrice NOT IN (20, 80, 1200);
 ```
+</details>
 
-### PostgreSQL - HAVING clause
+<details>
+    <summary><h3>PostgreSQL - HAVING clause</h3></summary>
 The HAVING clause in PostgreSQL filters grouped records after the GROUP BY clause is applied. It is used to filter groups based on aggregate conditions.
 
 - Filters grouped records based on aggregate conditions.
@@ -382,8 +399,10 @@ GROUP BY Color
 HAVING COUNT(*) > 1
 AND AVG(ListPrice) > 100;
 ```
+</details>
 
-### PostgreSQL - GROUP BY Clause
+<details>
+    <summary><h3>PostgreSQL - GROUP BY Clause</h3></summary>
 PostgreSQL GROUP BY clause divides rows into categories based on one or more column values, making it easier to calculate summary information for each category.
 
 - Creates separate result sets for each category.
@@ -430,8 +449,10 @@ FROM Sales.SalesOrderHeader
 GROUP BY TerritoryID, Status
 ORDER BY TerritoryID, Status;
 ```
+</details>
 
-### PostgreSQL - LIKE Operator
+<details>
+    <summary><h3>PostgreSQL - LIKE Operator</h3></summary>
 The PostgreSQL LIKE operator searches for a specified pattern in a text value. It is commonly used with wildcard characters to perform flexible string matching in SQL queries.
 
 - Matches text based on a specified pattern.
@@ -464,8 +485,10 @@ SELECT ProductID, Name, Color, ListPrice
 FROM production.product
 WHERE Name NOT LIKE 'M%';
 ```
+</details>
 
-### PostgreSQL - BETWEEN Operator
+<details>
+    <summary><h3>PostgreSQL - BETWEEN Operator</h3></summary>
 The BETWEEN operator in PostgreSQL is used to filter rows where a column value falls within a specified range. The range is inclusive, meaning both the starting and ending values are included in the result.
 
 - Can be used with numeric, text and date values.
@@ -499,8 +522,10 @@ FROM production.product
 WHERE ListPrice BETWEEN 100 AND 1000
 ORDER BY ListPrice DESC;
 ```
+</details>
 
-### PostgreSQL - CREATE TABLE
+<details>
+    <summary><h3>PostgreSQL - CREATE TABLE</h3></summary>
 The CREATE TABLE statement in PostgreSQL is used to create a new table in a database by defining its structure.
 
 - Defines column names and their data types.
@@ -516,8 +541,10 @@ CREATE TABLE Department (
     ModifiedDate TIMESTAMP NOT NULL DEFAULT NOW()
 );
 ```
+</details>
 
-### PostgreSQL - SELECT INTO
+<details>
+    <summary><h3>PostgreSQL - SELECT INTO</h3></summary>
 The PostgreSQL SELECT INTO statement allows users to create a new table directly from the result set of a query. This command is ideal for duplicating or organizing data from an existing table into a new one for further analysis. SELECT INTO does not return data to the client but saves it in a new table, allowing for streamlined data handling and improved query performance.
 
 1. Creating a Permanant table
@@ -533,8 +560,10 @@ SELECT *
 INTO TEMP TABLE department_temp
 FROM Department;
 ```
+</details>
 
-### PostgreSQL - ALTER TABLE
+<details>
+    <summary><h3>PostgreSQL - ALTER TABLE</h3></summary>
 The ALTER TABLE statement in PostgreSQL is used to modify the structure of an existing table without deleting the existing data.
 
 - Modifies table structure by adding, modifying, dropping, or renaming columns and tables.
@@ -603,8 +632,10 @@ INSERT INTO department_copy
 SELECT *
 FROM Department;
 ```
+</details>
 
-### PostgreSQL - INSERT
+<details>
+    <summary><h3>PostgreSQL - INSERT</h3></summary>P
 ```
 CREATE TABLE ProductCategory (
     ProductCategoryID SERIAL PRIMARY KEY,
@@ -655,8 +686,10 @@ VALUES
     (3, 'Clothing', DEFAULT, DEFAULT),
     (4, 'Accessories', DEFAULT, DEFAULT);
 ```
+</deatils>
 
-### PostgreSQL - UPDATE Statement
+<details>
+    <summary><h3>PostgreSQL - UPDATE Statement</h3></summary>
 The PostgreSQL UPDATE statement is used to modify existing data in a table by changing the values of one or more columns.
 
 - The WHERE clause specifies which rows should be updated.
@@ -690,8 +723,10 @@ WHERE ProductCategoryID IN (3, 4);
 UPDATE ProductCategory
 SET ModifiedDate = CURRENT_TIMESTAMP;
 ```
+</deatils>
 
-### PostgreSQL - DELETE Statement
+<deatils>
+<summary><h3>PostgreSQL - DELETE Statement</h3></summary>
 The DELETE statement in PostgreSQL is used to remove one or more rows from a table. The WHERE clause specifies which rows should be deleted. If the WHERE clause is omitted, all rows in the table are deleted, while the table structure remains unchanged.
 
 1. Delete a single row
@@ -710,8 +745,10 @@ WHERE ProductCategoryID IN (2, 3);
 ```
 DELETE FROM ProductCategory;
 ```
+</details>
 
-### PostgreSQL - Upsert Statement
+<details>
+<summary><h3>PostgreSQL - Upsert Statement</h3></summary>
 The PostgreSQL UPSERT operation is used to insert a new row into a table or update an existing row if a conflict occurs. It is implemented using the INSERT ... ON CONFLICT clause, which helps prevent duplicate records and simplifies insert-or-update operations.
 
 - Prevent duplicate records based on PRIMARY KEY or UNIQUE constraints.
@@ -761,21 +798,25 @@ DO UPDATE
 SET Name = EXCLUDED.Name
 WHERE ProductCategory.Name <> EXCLUDED.Name;
 ```
+</details>
 
-### PostgreSQL - Transactions
+<details>
+<summary><h3>PostgreSQL - Transactions</h3></summary>
 A PostgreSQL transaction groups one or more SQL statements (such as INSERT, UPDATE, DELETE and SELECT) into a single unit of work. It ensures that either all operations are completed successfully or none of them are applied, helping maintain data consistency and integrity.
 
 - Execute multiple SQL statements as a single unit.
 - Commit all changes only after successful execution and roll back changes if an error occurs.
 - Ensure reliable and consistent database operations.
+</details>
 
-##### ACID Properties
+<details>
+    <summary><h3>ACID Properties</h3></summary>
 Atomicity: Ensures that all operations in a transaction are completed successfully or none of them are applied. 
 Consistency: Ensures that the database moves from one valid state to another while following all constraints and rules. 
 Isolation: Ensures that concurrent transactions do not interfere with each other. 
 Durability: Ensures that committed changes are permanently stored, even if the database system crashes.
 
-##### PostgreSQL Transaction Control Commands
+<h5>PostgreSQL Transaction Control Commands</h5>
 1. BEGIN Command
 ```
 BEGIN;
@@ -807,21 +848,25 @@ ROLLBACK TO SAVEPOINT savepoint_name;
 ```
 RELEASE SAVEPOINT savepoint_name;
 ```
+</details>
 
-##### Types of PostgreSQL Transactions
+<details>
+    <summary><h3>Types of PostgreSQL Transactions</h3></summary>
 Read Transactions: Retrieve data using SELECT statements. 
 Write Transactions: Modify data using INSERT, UPDATE or DELETE. 
 Implicit Transactions: PostgreSQL automatically treats each SQL statement as a transaction when no explicit transaction is started. 
 Explicit Transactions: Transactions manually controlled using BEGIN, COMMIT and ROLLBACK.
 
-##### Best Practices
+<h5> Best Practices </h5>
 - Keep transactions as short as possible to reduce locking.
 - Commit transactions only after verifying all operations.
 - Use ROLLBACK to recover from errors.
 - Use SAVEPOINT when partial rollback is required.
 - Avoid long-running transactions to improve concurrency and performance.
+</details>
 
-### PostgreSQL Commit Command
+<details>
+    <summary><h3>PostgreSQL Commit Command</h3></summary>
 In PostgreSQL, the COMMIT command is used to finalize a transaction by saving all changes made during that transaction to the database. It ensures that any modifications to the database, such as inserts, updates, or deletes, are permanently stored. As shown in the given below syntax of PostgreSQL COMMIT, all three variations achieve the same goal. They save the changes made during the current transaction to the database. Unlike other database languages in PostgreSQL, we commit the transaction in 3 different forms which are mentioned above.
 
 1. Inserting Data with COMMIT
@@ -848,8 +893,10 @@ WHERE customer_id = 2;
 
 COMMIT;
 ```
+</details>
 
-### PostgreSQL - Primary Key
+<details> 
+    <summary><h3>PostgreSQL - Primary Key</h3></summary>
 The PRIMARY KEY constraint in PostgreSQL uniquely identifies each record in a table. Every table can have only one primary key, which can consist of one or more columns.
 
 - Prevent duplicate values in the primary key column.
@@ -867,7 +914,8 @@ CREATE TABLE Products (
 );
 ```
 
-##### Types of Primary Key
+
+<h5> Types of Primary Key </h5>
 Simple Primary Key: A primary key that consists of a single column. <br>
 Composite Primary Key: A primary key that consists of two or more columns.
 
@@ -894,8 +942,9 @@ CREATE TABLE BusinessEntityAddress_Copy (
     PRIMARY KEY (BusinessEntityID, AddressID, AddressTypeID)
 );
 ```
+</details>
 
-### PostgreSQL - Foreign Key
+<details> <summary><h3>PostgreSQL - Foreign Key</h3></summary>
 A FOREIGN KEY constraint in PostgreSQL is used to establish a relationship between two tables by ensuring that values in the child table match existing values in the parent table. It helps maintain referential integrity by preventing invalid references between related tables.
 
 - Prevent orphan records and invalid data relationships.
@@ -982,6 +1031,7 @@ INSERT INTO FK_Practice.BusinessEntityAddress
 (BusinessEntityID, AddressID, AddressTypeID)
 VALUES (99, 101, 2);
 ```
+</details>
 
 ### PostgreSQL - CHECK Constraint
 The CHECK constraint in PostgreSQL is used to enforce a condition on the values stored in a column or a group of columns. It ensures that only values satisfying the specified condition can be inserted or updated in the table. The CHECK constraint allows users to:
