@@ -1,0 +1,46 @@
+CREATE TABLE Product (
+    ProductID SERIAL PRIMARY KEY,
+    Name VARCHAR(50) NOT NULL,
+    ProductNumber VARCHAR(25) NOT NULL,
+    Color VARCHAR(15) NULL,
+    StandardCost NUMERIC NOT NULL,
+    ListPrice NUMERIC NOT NULL,
+    Size VARCHAR(5) NULL,
+    Weight DECIMAL(8,2) NULL,
+    DaysToManufacture INTEGER NOT NULL
+);
+
+-- Having with COUNT()
+SELECT Color, COUNT(*) AS total_products
+FROM Product
+GROUP BY Color
+HAVING COUNT(*) > 1;
+
+-- Having with SUM()
+SELECT Color, SUM(ListPrice) AS total_price
+FROM Product
+GROUP BY Color
+HAVING SUM(ListPrice) > 1000;
+
+-- Having with AVG()
+SELECT Color, AVG(ListPrice) AS average_price
+FROM Product
+GROUP BY Color
+HAVING AVG(ListPrice) > 100;
+
+-- Having with WHERE
+SELECT Color, COUNT(*) AS total_products
+FROM Product
+WHERE ListPrice > 20
+AND Color = 'Black'
+GROUP BY Color
+HAVING COUNT(*) > 1;
+
+-- Having with Multiple Conditions
+SELECT Color,
+       COUNT(*) AS total_products,
+       AVG(ListPrice) AS average_price
+FROM Product
+GROUP BY Color
+HAVING COUNT(*) > 1
+AND AVG(ListPrice) > 100;

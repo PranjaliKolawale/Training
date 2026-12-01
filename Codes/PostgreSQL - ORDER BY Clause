@@ -1,0 +1,38 @@
+CREATE TABLE Product (
+    ProductID SERIAL PRIMARY KEY,
+    Name VARCHAR(50) NOT NULL,
+    ProductNumber VARCHAR(25) NOT NULL,
+    Color VARCHAR(15) NULL,
+    StandardCost NUMERIC NOT NULL,
+    ListPrice NUMERIC NOT NULL,
+    Size VARCHAR(5) NULL,
+    Weight DECIMAL(8,2) NULL,
+    DaysToManufacture INTEGER NOT NULL
+);
+
+-- Sort Data in ascending order
+SELECT ProductID, Name, ListPrice
+FROM Product
+ORDER BY ListPrice ASC;
+
+-- Sort Data in descending order
+SELECT ProductID, Name, ListPrice
+FROM Product
+ORDER BY ListPrice DESC;
+
+-- Sort By Multiple Columns
+SELECT ProductID, Name, Color, ListPrice
+FROM Product
+ORDER BY Color ASC, ListPrice DESC;
+
+-- Use ORDER BY with a WHERE Clause
+SELECT ProductID, Name, Color, ListPrice
+FROM Production.Product
+WHERE Color = 'Black'
+ORDER BY ListPrice ASC;
+
+-- Use ORDER BY with Limit
+SELECT ProductID, Name, ListPrice
+FROM Product
+ORDER BY ListPrice DESC
+LIMIT 5;

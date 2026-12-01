@@ -1,0 +1,30 @@
+CREATE TABLE Product (
+    ProductID SERIAL PRIMARY KEY,
+    Name VARCHAR(50) NOT NULL,
+    ProductNumber VARCHAR(25) NOT NULL,
+    Color VARCHAR(15) NULL,
+    StandardCost NUMERIC NOT NULL,
+    ListPrice NUMERIC NOT NULL,
+    Size VARCHAR(5) NULL,
+    Weight DECIMAL(8,2) NULL,
+    DaysToManufacture INTEGER NOT NULL
+);
+
+-- Using WHERE with a Comparison Operator
+SELECT * FROM Product
+WHERE ListPrice > 1000;
+
+-- Using WHERE with a String Condition
+SELECT * FROM Product
+WHERE Color = 'Black';
+
+-- Using WHERE with Multiple Conditions
+SELECT * FROM Product
+WHERE Color = 'Black'
+AND ListPrice > 500;
+
+-- Using WHERE with UPDATE
+UPDATE Product
+SET ListPrice = 1500
+WHERE ProductID = 1;*/
+

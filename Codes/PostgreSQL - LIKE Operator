@@ -1,0 +1,31 @@
+CREATE TABLE Product (
+    ProductID SERIAL PRIMARY KEY,
+    Name VARCHAR(50) NOT NULL,
+    ProductNumber VARCHAR(25) NOT NULL,
+    Color VARCHAR(15) NULL,
+    StandardCost NUMERIC NOT NULL,
+    ListPrice NUMERIC NOT NULL,
+    Size VARCHAR(5) NULL,
+    Weight DECIMAL(8,2) NULL,
+    DaysToManufacture INTEGER NOT NULL
+);
+
+-- Find Names Starting with 'Jen'
+ProductID, Name, Color, ListPrice
+FROM Product
+WHERE Name LIKE 'M%';
+
+-- Find Product Names Containing 'Bike'
+SELECT ProductID, Name, Color, ListPrice
+FROM Product
+WHERE Name LIKE '%Bike%';
+
+-- Use Both % and _ Wildcards
+SELECT ProductID, Name, Color, ListPrice
+FROM Product
+WHERE Name LIKE 'M___';
+
+-- Find Product Names That do not Start with 'M'
+SELECT ProductID, Name, Color, ListPrice
+FROM Product
+WHERE Name NOT LIKE 'M%';
