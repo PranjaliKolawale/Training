@@ -1,0 +1,32 @@
+CREATE TABLE Product (
+    ProductID SERIAL PRIMARY KEY,
+    Name VARCHAR(50) NOT NULL,
+    ProductNumber VARCHAR(25) NOT NULL,
+    Color VARCHAR(15) NULL,
+    StandardCost NUMERIC NOT NULL,
+    ListPrice NUMERIC NOT NULL,
+    Size VARCHAR(5) NULL,
+    Weight DECIMAL(8,2) NULL,
+    DaysToManufacture INTEGER NOT NULL
+);
+
+--Use Between with Numeric Values
+SELECT ProductID, Name, ListPrice
+FROM Product
+WHERE ListPrice BETWEEN 100 AND 1000;
+
+--Use NOT Between
+SELECT ProductID, Name, ListPrice
+FROM Product
+WHERE ListPrice NOT BETWEEN 100 AND 1000;
+
+--Use Between with Text Values
+SELECT ProductID, Name, Color
+FROM Product
+WHERE Name BETWEEN 'A' AND 'M';
+
+--Use Between ORDER BY
+SELECT ProductID, Name, ListPrice
+FROM production.product
+WHERE ListPrice BETWEEN 100 AND 1000
+ORDER BY ListPrice DESC;
