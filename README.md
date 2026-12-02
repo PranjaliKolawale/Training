@@ -1,4 +1,4 @@
-# PostgreSQL
+<details><summary><h1>PostgreSQL</h1></summary>
 Postgresql is an open-source relational database management system (RDBMS) that stores and manages data in structured tables using SQL.
 
 Designed to manage structured data with high reliability and cosistency.
@@ -1340,7 +1340,7 @@ UNIQUE index in PostgreSQL ensures that all values in the indexed column (or com
 2. Create a UNIQUE Index on Multiple Columns
 3. Insert a Duplicate Value
 </details>
-
+</details>
 
 
 
