@@ -4,23 +4,22 @@
   <details>
   <summary><h3>1. Introduction to Pandas</h3></summary>
     Pandas (stands for Python Data Analysis) is an open-source software library designed for data manipulation and analysis.
-
-    - Built on top of NumPy, efficiently manages large datasets, offering tools for data cleaning, transformation and analysis.
-    - Seamlessly integrates with other Python libraries like NumPy, Matplotlib and scikit-learn.
-    - Revolves around two primary Data structures: Series (1D) and DataFrame (2D)
-    - Provides methods like .dropna() and .fillna() to handle missing values seamlessly
+    Built on top of NumPy, efficiently manages large datasets, offering tools for data cleaning, transformation and analysis.
+    Seamlessly integrates with other Python libraries like NumPy, Matplotlib and scikit-learn.
+    Revolves around two primary Data structures: Series (1D) and DataFrame (2D)
+    Provides methods like .dropna() and .fillna() to handle missing values seamlessly
 
     <b>What is Pandas Used for?</b>
-     - Reading and writing data from various file formats like CSV, Excel and SQL databases.
-     - Cleaning and preparing data (handling missing values, filtering, removing duplicates).
-     - Merging, joining, and reshaping datasets.
-     - Performing statistical analysis and descriptive statistics.
-     - Visualizing data quickly.
+    Reading and writing data from various file formats like CSV, Excel and SQL databases.
+    Cleaning and preparing data (handling missing values, filtering, removing duplicates).
+    Merging, joining, and reshaping datasets.
+    Performing statistical analysis and descriptive statistics.
+    Visualizing data quickly.
   </details>
 
   <details>
   <summary><h3>2. Pandas Series</h3></summary>
-    A Series is a one-dimensional labeled array capable of holding any data type (integers, strings, floating-point numbers, Python objects, etc.). It’s similar to a column in a spreadsheet or a database table.
+    A Series is a one-dimensional labeled array capable of holding any data type (integers, strings, floating-point numbers, Python objects,  etc.). It’s similar to a column in a spreadsheet or a database table.<br>
     1. Creating a Series
     ```
     ser = pd.Series()
@@ -29,7 +28,7 @@
 
   <details>
   <summary><h3>3. Pandas DataFrame</h3></summary>
-     A DataFrame can be created using various data structures like lists, dictionaries, NumPy arrays etc.
+     A DataFrame can be created using various data structures like lists, dictionaries, NumPy arrays etc. <br>
     1. Creating a DataFrame
     ```
     df = pd.DataFrame()
@@ -38,7 +37,7 @@
 
   <details>
   <summary><h3>4. Reading File(CSV, JSON)</h3></summary>
-
+    
     ```
     df = pd.read_csv("netflix_titles.csv")
     df = pd.read_json("netflix_titles.json")
@@ -48,29 +47,29 @@
 
   <details>
   <summary><h3>5. Data Selection and Indexing</h3></summary>
-    1. Selecting Columns
+    1. Selecting Columns<br>
     ```
     print(df[['title', 'type', 'release_year']])
     ```
 
-    2. Select 5 Rows
+    2. Select 5 Rows<br>
     iloc: Integer-position based selection
     ```
     print(df.iloc[0:5])
     ```
 
-    3. Select row using index
+    3. Select row using index<br>
     loc: Label based selection
     ```
     print(df.loc[0])
     ```
 
-    4. Based on particular condition
+    4. Based on particular condition<br>
     ```
     print(df[df['release_year'] > 2020])
     ```
 
-    5. Selecting a multiple condition
+    5. Selecting a multiple condition<br>
     ```
     print(df[(df['type'] == 'Movie') & (df['release_year'] > 2020)])
     ```
