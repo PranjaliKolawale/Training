@@ -1,7 +1,7 @@
 <details>
   <summary><h1>Pandas</h1></summary>
 
-<details> <summary><strong>1. Introduction to Pandas</strong></summary>
+<details> <summary><h3>1. Introduction to Pandas</h3></summary>
 
 ### What is Pandas?
 
@@ -25,24 +25,25 @@ Pandas (Python Data Analysis Library) is an open-source Python library used for 
 </details>
 
 
-<details> <summary><strong>2. Pandas Series</strong></summary>
+<details> <summary><h3>2. Pandas Series</h3></summary>
 
 A Series is a one-dimensional labeled array capable of holding data of different types, such as integers, strings, floating-point numbers, and Python objects. It is similar to a single column in a spreadsheet or database table.
 
 Creating a Series
-
+```
 import pandas as pd
 
 ser = pd.Series([10, 20, 30, 40, 50])
 print(ser)
+```
 </details>
 
-<details> <summary><strong>3. Pandas DataFrame</strong></summary>
+<details> <summary><h3>3. Pandas DataFrame</h3></summary>
 
 A DataFrame is a two-dimensional labeled data structure consisting of rows and columns. It can be created using various data structures such as lists, dictionaries, NumPy arrays, etc. It is similar to a table in Excel or a database.
 
 Creating a DataFrame
-
+```
 import pandas as pd
 
 data = {
@@ -53,6 +54,7 @@ data = {
 
 df = pd.DataFrame(data)
 print(df)
+```
 </details>
 
   <details>
