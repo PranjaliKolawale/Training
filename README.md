@@ -1,43 +1,62 @@
 <details>
   <summary><h1>Pandas</h1></summary>
 
-  <details>
-  <summary><h3>1. Introduction to Pandas</h3></summary>
-    Pandas (stands for Python Data Analysis) is an open-source software library designed for data manipulation and analysis.
-    Built on top of NumPy, efficiently manages large datasets, offering tools for data cleaning, transformation and analysis.
-    Seamlessly integrates with other Python libraries like NumPy, Matplotlib and scikit-learn.
-    Revolves around two primary Data structures: Series (1D) and DataFrame (2D)
-    Provides methods like .dropna() and .fillna() to handle missing values seamlessly
+<details> <summary><strong>1. Introduction to Pandas</strong></summary>
 
-    <b>What is Pandas Used for?</b>
-    Reading and writing data from various file formats like CSV, Excel and SQL databases.
-    Cleaning and preparing data (handling missing values, filtering, removing duplicates).
-    Merging, joining, and reshaping datasets.
-    Performing statistical analysis and descriptive statistics.
-    Visualizing data quickly.
-  </details>
+### What is Pandas?
 
-  <details>
-  <summary><h3>2. Pandas Series</h3></summary>
-    A Series is a one-dimensional labeled array capable of holding any data type (integers, strings, floating-point numbers, Python objects,  etc.). It’s similar to a column in a spreadsheet or a database table.<br>
-    1. Creating a Series
-    ```
-    ser = pd.Series()
-    ```
-  </details>
+Pandas (Python Data Analysis Library) is an open-source Python library used for data manipulation and analysis.
 
-  <details>
-  <summary><h3>3. Pandas DataFrame</h3></summary>
-     A DataFrame can be created using various data structures like lists, dictionaries, NumPy arrays etc. <br>
-    1. Creating a DataFrame
-    ```
-    df = pd.DataFrame()
-    ```
-  </details>
+- Built on top of NumPy, it efficiently handles structured data.
+- Provides tools for data cleaning, transformation, and analysis.
+- Integrates with libraries like NumPy, Matplotlib, and Scikit-learn.
+- Revolves around two primary data structures: **Series (1D)** and **DataFrame (2D)**.
+- Provides methods like `dropna()` and `fillna()` to handle missing values.
+
+### What is Pandas Used For?
+
+- Reading and writing data in formats like CSV, Excel, JSON, and SQL databases.
+- Cleaning and preparing data by handling missing values and duplicates.
+- Filtering, sorting, and manipulating datasets.
+- Merging, joining, and reshaping datasets.
+- Performing statistical analysis and descriptive statistics.
+- Creating data visualizations.
+
+</details>
+
+
+<details> <summary><strong>2. Pandas Series</strong></summary>
+
+A Series is a one-dimensional labeled array capable of holding data of different types, such as integers, strings, floating-point numbers, and Python objects. It is similar to a single column in a spreadsheet or database table.
+
+Creating a Series
+
+import pandas as pd
+
+ser = pd.Series([10, 20, 30, 40, 50])
+print(ser)
+</details>
+
+<details> <summary><strong>3. Pandas DataFrame</strong></summary>
+
+A DataFrame is a two-dimensional labeled data structure consisting of rows and columns. It can be created using various data structures such as lists, dictionaries, NumPy arrays, etc. It is similar to a table in Excel or a database.
+
+Creating a DataFrame
+
+import pandas as pd
+
+data = {
+    'Name': ['Rahul', 'Priya', 'Amit'],
+    'Age': [22, 24, 21],
+    'City': ['Pune', 'Mumbai', 'Delhi']
+}
+
+df = pd.DataFrame(data)
+print(df)
+</details>
 
   <details>
   <summary><h3>4. Reading File(CSV, JSON)</h3></summary>
-    
     ```
     df = pd.read_csv("netflix_titles.csv")
     df = pd.read_json("netflix_titles.json")
