@@ -1,68 +1,4 @@
-# PostgreSQL Notes – Contents
-
-- [PostgreSQL](#postgresql)
-  - [Data Types of PostgreSQL](#data-types-of-postgresql)
-- [Working PostgreSQL](#working-postgresql)
-- [Why choose PostgreSQL over other SQL Databases.](#why-choose-postgresql-over-other-sql-databases)
-- [Applications](#applications)
-- [PostgreSQL - Database](#postgresql---database)
-- [PostgresSQL Alter](#postgressql-alter)
-- [PostgreSQL Data Types](#postgresql-data-types)
-- [PostgreSQL - SELECT](#postgresql---select)
-- [PostgreSQL - ORDER BY Clause](#postgresql---order-by-clause)
-- [PostgreSQL - WHERE Clause](#postgresql---where-clause)
-- [PostgreSQL - FETCH Clause](#postgresql---fetch-clause)
-- [PostgreSQL - IN operator](#postgresql---in-operator)
-- [PostgreSQL - HAVING clause](#postgresql---having-clause)
-- [PostgreSQL - GROUP BY Clause](#postgresql---group-by-clause)
-- [PostgreSQL - LIKE Operator](#postgresql---like-operator)
-- [PostgreSQL - BETWEEN Operator](#postgresql---between-operator)
-- [PostgreSQL - CREATE TABLE](#postgresql---create-table)
-- [PostgreSQL - SELECT INTO](#postgresql---select-into)
-- [PostgreSQL - ALTER TABLE](#postgresql---alter-table)
-- [PostgreSQL - INSERT](#postgresql---insert)
-- [PostgreSQL - UPDATE Statement](#postgresql---update-statement)
-- [PostgreSQL - DELETE Statement](#postgresql---delete-statement)
-- [PostgreSQL - Upsert Statement](#postgresql---upsert-statement)
-- [PostgreSQL - Transactions](#postgresql---transactions)
-- [ACID Properties](#acid-properties)
-- [Types of PostgreSQL Transactions](#types-of-postgresql-transactions)
-- [PostgreSQL Commit Command](#postgresql-commit-command)
-- [PostgreSQL - Primary Key](#postgresql---primary-key)
-- [PostgreSQL - Foreign Key](#postgresql---foreign-key)
-- [PostgreSQL - CHECK Constraint](#postgresql---check-constraint)
-- [PostgreSQL - UNIQUE Constraint](#postgresql---unique-constraint)
-- [PostgreSQL - NOT NULL Constraint](#postgresql---not-null-constraint)
-- [JOINS](#joins)
-  - [Types of Joins](#types-of-joins)
-  - [5. SCHEMA](#5-schema)
-  - [1. CREATE SCHEMA](#1-create-schema)
-  - [2. DROP SCHEMA](#2-drop-schema)
-  - [3. ALTER SCHEMA](#3-alter-schema)
-- [Functions](#functions)
-  - [Function Overloading](#function-overloading)
-  - [Drop Function](#drop-function)
-  - [MAX Function](#max-function)
-  - [MIN Function](#min-function)
-  - [SUM Function](#sum-function)
-  - [COUNT Function](#count-function)
-  - [EXTRACT Function](#extract-function)
-  - [REPLACE Function](#replace-function)
-  - [Block Structure](#block-structure)
-  - [Variable](#variable)
-- [Procedures](#procedures)
-  - [Stored Procedures](#stored-procedures)
-- [Triggers](#triggers)
-  - [CREATE TRIGGER](#create-trigger)
-  - [DROP Trigger](#drop-trigger)
-  - [Disabling a Trigger](#disabling-a-trigger)
-  - [Enabling a Trigger](#enabling-a-trigger)
-- [Indexes](#indexes)
-  - [CREATE INDEX](#create-index)
-  - [List Indexes](#list-indexes)
-  - [UNIQUE Index](#unique-index)
-
-<details><summary><h1 id="postgresql">PostgreSQL</h1></summary>
+<details><summary><h1>PostgreSQL</h1></summary>
 Postgresql is an open-source relational database management system (RDBMS) that stores and manages data in structured tables using SQL.
 
 Designed to manage structured data with high reliability and cosistency.
@@ -70,7 +6,7 @@ Supports advanced SQL features, transactions, indexes, and stored procedures.
 Handles relational, JSON, array, and custom data types efficiently.
 Used by banking, e-commerce, healthcare, and enterprise applications to manage large volumes of data securely.
 
-<details><summary> <h5 id="data-types-of-postgresql">Data Types of PostgreSQL </h5></summary>
+<details><summary> <h5>Data Types of PostgreSQL </h5></summary>
 | Category | Data Types | Description |
 |----------|------------|-------------|
 | Numeric Types | Integer, BIG INT, DECIMAL | Store numeric values |
@@ -81,7 +17,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 </details>
 
 <details>
-<summary><h3 id="working-postgresql">Working PostgreSQL</h3></summary>
+<summary><h3>Working PostgreSQL</h3></summary>
 - Stores data in tables using a row-based structure.
 - Uses a relational model to manage and organize data.
 - Records transactions in write-ahead logs (WAL) for durability and recovery.
@@ -90,7 +26,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 </details>
 
 <details>
-<summary><h3 id="why-choose-postgresql-over-other-sql-databases">Why choose PostgreSQL over other SQL Databases.</h3></summary>
+<summary><h3>Why choose PostgreSQL over other SQL Databases.</h3></summary>
 - Open source and Free: PostgreSQL is completely free to use and has a strong developer community.
 - Advanced SQL Support: Supports complex queries, joins, subqueries, views stored procedures and triggers.
 - Acid Compliance: Ensure reliable and secure transactions with data integrity.
@@ -101,7 +37,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 </details>
 
 <details>
-<summary><h3 id="applications">Applications</h3></summary>
+<summary><h3>Applications</h3></summary>
 - Enterprise Application: Used in large business system requiring realiability.
 - Data Analytics and Warehousing: Stores and processes large volumes of data for analysis.
 - Financial Systems: Supports Banking and Financial applications with strong transaction management.
@@ -110,7 +46,7 @@ Used by banking, e-commerce, healthcare, and enterprise applications to manage l
 </details>
 
 <details>
-<summary><h3 id="postgresql---database"><h3>PostgreSQL - Database</h3></summary>
+<summary><h3><PostgresSQL - Database/h3></summary>
 Creating a database in PostgreSQL allows users to store, organize and manage related data in a separate database environment.
 
 - Supports multiple databases on one server.
@@ -128,7 +64,7 @@ pg_restore -U postgres -d dvdrental C:\Users\sample_database\dvdrental.tar
 </details>
 
 <details>
-<summary><h3 id="postgressql-alter">PostgresSQL Alter </h3></summary>
+<summary><h3>PostgresSQL Alter </h3></summary>
 PostgreSQL ALTER DATABASE command modifies the properties of an existing database, such as its name, owner, configuration settings or connection limits. It helps administrators manage and update database settings without recreating the database.
 
 - Modifies database properties and settings.
@@ -160,7 +96,7 @@ CONNECTION LIMIT limit;
 </details>
 
 <details>
-<summary><h3 id="postgresql-data-types">PostgreSQL Data Types</h3></summary>
+<summary><h3>PostgreSQL Data Types</h3></summary>
 
 1. Numeric Types
 
@@ -242,7 +178,7 @@ CONNECTION LIMIT limit;
 </details>
 
 <details>
-<summary><h3 id="postgresql---select">PostgreSQL - SELECT</h3></summary>
+<summary><h3>PostgreSQL - SELECT</h3></summary>
 The SELECT statement in PostgreSQL is used to retrieve data from one or more tables. It allows you to fetch specific columns or all columns.
 
 - Supports filtering with the WHERE clause.
@@ -287,7 +223,7 @@ SELECT * FROM books ORDER BY price DESC;
 </details>
 
 <details> 
-<summary><h3 id="postgresql---order-by-clause">PostgreSQL - ORDER BY Clause</h3></summary>
+<summary><h3>PostgreSQL - ORDER BY Clause</h3></summary>
 ```
 CREATE TABLE Product (
     ProductID SERIAL PRIMARY KEY,
@@ -341,7 +277,7 @@ LIMIT 5;
 </details>
 
 <details>
-<summary><h3 id="postgresql---where-clause">PostgreSQL - WHERE Clause</h3></summary>
+<summary><h3>PostgreSQL - WHERE Clause</h3></summary>
 The WHERE clause in PostgreSQL is used to filter rows based on a specified condition. It returns only the records that satisfy the condition, making it easier to retrieve specific data from a table.
 
 - Can be used with SELECT, UPDATE and DELETE statements.
@@ -376,7 +312,7 @@ WHERE ProductID = 1;
 </details>
 
 <details>
-<summary><h3 id="postgresql---fetch-clause">PostgreSQL - FETCH Clause</h3></summary>
+<summary><h3>PostgreSQL - FETCH Clause</h3></summary>
 The PostgreSQL FETCH clause is an essential feature for controlling and managing the number of rows returned in our SQL queries. It provides a standardized approach for limiting results, similar to the LIMIT clause but with more flexibility and compatibility across different database systems.
 
 1. Fetching the First 10 Rows
@@ -394,7 +330,7 @@ OFFSET 5;
 </details>
 
 <details> 
-    <summary><h3 id="postgresql---in-operator">PostgreSQL - IN operator</h3></summary>
+    <summary><h3>PostgreSQL - IN operator</h3></summary>
 The IN operator in PostgreSQL is used to check whether a value matches any value in a specified list. It provides a simple way to compare a column against multiple values without using multiple OR conditions.
 
 - Can be used with SELECT, UPDATE and DELETE statements.
@@ -414,7 +350,7 @@ WHERE ListPrice NOT IN (20, 80, 1200);
 </details>
 
 <details>
-    <summary><h3 id="postgresql---having-clause">PostgreSQL - HAVING clause</h3></summary>
+    <summary><h3>PostgreSQL - HAVING clause</h3></summary>
 The HAVING clause in PostgreSQL filters grouped records after the GROUP BY clause is applied. It is used to filter groups based on aggregate conditions.
 
 - Filters grouped records based on aggregate conditions.
@@ -467,7 +403,7 @@ AND AVG(ListPrice) > 100;
 </details>
 
 <details>
-    <summary><h3 id="postgresql---group-by-clause">PostgreSQL - GROUP BY Clause</h3></summary>
+    <summary><h3>PostgreSQL - GROUP BY Clause</h3></summary>
 PostgreSQL GROUP BY clause divides rows into categories based on one or more column values, making it easier to calculate summary information for each category.
 
 - Creates separate result sets for each category.
@@ -517,7 +453,7 @@ ORDER BY TerritoryID, Status;
 </details>
 
 <details>
-    <summary><h3 id="postgresql---like-operator">PostgreSQL - LIKE Operator</h3></summary>
+    <summary><h3>PostgreSQL - LIKE Operator</h3></summary>
 The PostgreSQL LIKE operator searches for a specified pattern in a text value. It is commonly used with wildcard characters to perform flexible string matching in SQL queries.
 
 - Matches text based on a specified pattern.
@@ -553,7 +489,7 @@ WHERE Name NOT LIKE 'M%';
 </details>
 
 <details>
-    <summary><h3 id="postgresql---between-operator">PostgreSQL - BETWEEN Operator</h3></summary>
+    <summary><h3>PostgreSQL - BETWEEN Operator</h3></summary>
 The BETWEEN operator in PostgreSQL is used to filter rows where a column value falls within a specified range. The range is inclusive, meaning both the starting and ending values are included in the result.
 
 - Can be used with numeric, text and date values.
@@ -590,7 +526,7 @@ ORDER BY ListPrice DESC;
 </details>
 
 <details>
-    <summary><h3 id="postgresql---create-table">PostgreSQL - CREATE TABLE</h3></summary>
+    <summary><h3>PostgreSQL - CREATE TABLE</h3></summary>
 The CREATE TABLE statement in PostgreSQL is used to create a new table in a database by defining its structure.
 
 - Defines column names and their data types.
@@ -609,7 +545,7 @@ CREATE TABLE Department (
 </details>
 
 <details>
-    <summary><h3 id="postgresql---select-into">PostgreSQL - SELECT INTO</h3></summary>
+    <summary><h3>PostgreSQL - SELECT INTO</h3></summary>
 The PostgreSQL SELECT INTO statement allows users to create a new table directly from the result set of a query. This command is ideal for duplicating or organizing data from an existing table into a new one for further analysis. SELECT INTO does not return data to the client but saves it in a new table, allowing for streamlined data handling and improved query performance.
 
 1. Creating a Permanant table
@@ -628,7 +564,7 @@ FROM Department;
 </details>
 
 <details>
-    <summary><h3 id="postgresql---alter-table">PostgreSQL - ALTER TABLE</h3></summary>
+    <summary><h3>PostgreSQL - ALTER TABLE</h3></summary>
 The ALTER TABLE statement in PostgreSQL is used to modify the structure of an existing table without deleting the existing data.
 
 - Modifies table structure by adding, modifying, dropping, or renaming columns and tables.
@@ -700,7 +636,7 @@ FROM Department;
 </details>
 
 <details>
-    <summary><h3 id="postgresql---insert">PostgreSQL - INSERT</h3></summary>P
+    <summary><h3>PostgreSQL - INSERT</h3></summary>P
 ```
 CREATE TABLE ProductCategory (
     ProductCategoryID SERIAL PRIMARY KEY,
@@ -751,10 +687,10 @@ VALUES
     (3, 'Clothing', DEFAULT, DEFAULT),
     (4, 'Accessories', DEFAULT, DEFAULT);
 ```
-</details>
+</deatils>
 
 <details>
-    <summary><h3 id="postgresql---update-statement">PostgreSQL - UPDATE Statement</h3></summary>
+    <summary><h3>PostgreSQL - UPDATE Statement</h3></summary>
 The PostgreSQL UPDATE statement is used to modify existing data in a table by changing the values of one or more columns.
 
 - The WHERE clause specifies which rows should be updated.
@@ -788,10 +724,10 @@ WHERE ProductCategoryID IN (3, 4);
 UPDATE ProductCategory
 SET ModifiedDate = CURRENT_TIMESTAMP;
 ```
-</details>
+</deatils>
 
-<details>
-<summary><h3 id="postgresql---delete-statement">PostgreSQL - DELETE Statement</h3></summary>
+<deatils>
+<summary><h3>PostgreSQL - DELETE Statement</h3></summary>
 The DELETE statement in PostgreSQL is used to remove one or more rows from a table. The WHERE clause specifies which rows should be deleted. If the WHERE clause is omitted, all rows in the table are deleted, while the table structure remains unchanged.
 
 1. Delete a single row
@@ -813,7 +749,7 @@ DELETE FROM ProductCategory;
 </details>
 
 <details>
-<summary><h3 id="postgresql---upsert-statement">PostgreSQL - Upsert Statement</h3></summary>
+<summary><h3>PostgreSQL - Upsert Statement</h3></summary>
 The PostgreSQL UPSERT operation is used to insert a new row into a table or update an existing row if a conflict occurs. It is implemented using the INSERT ... ON CONFLICT clause, which helps prevent duplicate records and simplifies insert-or-update operations.
 
 - Prevent duplicate records based on PRIMARY KEY or UNIQUE constraints.
@@ -866,7 +802,7 @@ WHERE ProductCategory.Name <> EXCLUDED.Name;
 </details>
 
 <details>
-<summary><h3 id="postgresql---transactions">PostgreSQL - Transactions</h3></summary>
+<summary><h3>PostgreSQL - Transactions</h3></summary>
 A PostgreSQL transaction groups one or more SQL statements (such as INSERT, UPDATE, DELETE and SELECT) into a single unit of work. It ensures that either all operations are completed successfully or none of them are applied, helping maintain data consistency and integrity.
 
 - Execute multiple SQL statements as a single unit.
@@ -875,7 +811,7 @@ A PostgreSQL transaction groups one or more SQL statements (such as INSERT, UPDA
 </details>
 
 <details>
-    <summary><h3 id="acid-properties">ACID Properties</h3></summary>
+    <summary><h3>ACID Properties</h3></summary>
 Atomicity: Ensures that all operations in a transaction are completed successfully or none of them are applied. 
 Consistency: Ensures that the database moves from one valid state to another while following all constraints and rules. 
 Isolation: Ensures that concurrent transactions do not interfere with each other. 
@@ -916,7 +852,7 @@ RELEASE SAVEPOINT savepoint_name;
 </details>
 
 <details>
-    <summary><h3 id="types-of-postgresql-transactions">Types of PostgreSQL Transactions</h3></summary>
+    <summary><h3>Types of PostgreSQL Transactions</h3></summary>
 Read Transactions: Retrieve data using SELECT statements. 
 Write Transactions: Modify data using INSERT, UPDATE or DELETE. 
 Implicit Transactions: PostgreSQL automatically treats each SQL statement as a transaction when no explicit transaction is started. 
@@ -931,7 +867,7 @@ Explicit Transactions: Transactions manually controlled using BEGIN, COMMIT and 
 </details>
 
 <details>
-    <summary><h3 id="postgresql-commit-command">PostgreSQL Commit Command</h3></summary>
+    <summary><h3>PostgreSQL Commit Command</h3></summary>
 In PostgreSQL, the COMMIT command is used to finalize a transaction by saving all changes made during that transaction to the database. It ensures that any modifications to the database, such as inserts, updates, or deletes, are permanently stored. As shown in the given below syntax of PostgreSQL COMMIT, all three variations achieve the same goal. They save the changes made during the current transaction to the database. Unlike other database languages in PostgreSQL, we commit the transaction in 3 different forms which are mentioned above.
 
 1. Inserting Data with COMMIT
@@ -961,7 +897,7 @@ COMMIT;
 </details>
 
 <details> 
-    <summary><h3 id="postgresql---primary-key">PostgreSQL - Primary Key</h3></summary>
+    <summary><h3>PostgreSQL - Primary Key</h3></summary>
 The PRIMARY KEY constraint in PostgreSQL uniquely identifies each record in a table. Every table can have only one primary key, which can consist of one or more columns.
 
 - Prevent duplicate values in the primary key column.
@@ -1009,7 +945,7 @@ CREATE TABLE BusinessEntityAddress_Copy (
 ```
 </details>
 
-<details> <summary><h3 id="postgresql---foreign-key">PostgreSQL - Foreign Key</h3></summary>
+<details> <summary><h3>PostgreSQL - Foreign Key</h3></summary>
 A FOREIGN KEY constraint in PostgreSQL is used to establish a relationship between two tables by ensuring that values in the child table match existing values in the parent table. It helps maintain referential integrity by preventing invalid references between related tables.
 
 - Prevent orphan records and invalid data relationships.
@@ -1099,7 +1035,7 @@ VALUES (99, 101, 2);
 </details>
 
 <details>
-    <summary><h3 id="postgresql---check-constraint">PostgreSQL - CHECK Constraint</h3></summary>
+    <summary><h3>PostgreSQL - CHECK Constraint</h3></summary>
 The CHECK constraint in PostgreSQL is used to enforce a condition on the values stored in a column or a group of columns. It ensures that only values satisfying the specified condition can be inserted or updated in the table. The CHECK constraint allows users to:
 
 - Prevent invalid data from being inserted or updated.
@@ -1114,7 +1050,7 @@ CHECK (LENGTH(EntityName) >= 3);
 </details>
 
 <details> 
-    <summary><h3 id="postgresql---unique-constraint">PostgreSQL - UNIQUE Constraint</h3></summary>
+    <summary><h3>PostgreSQL - UNIQUE Constraint</h3></summary>
 The UNIQUE constraint in PostgreSQL ensures that all values in a column or a group of columns are unique across the table. Unlike a PRIMARY KEY, a table can have multiple UNIQUE constraints and a UNIQUE column can contain NULL values (unless it is also defined as NOT NULL).
 
 - Prevent duplicate values in one or more columns.
@@ -1129,7 +1065,7 @@ UNIQUE (Name);
 </details>
 
 <details> 
-    <summary><h3 id="postgresql---not-null-constraint">PostgreSQL - NOT NULL Constraint</h3></summary>
+    <summary><h3>PostgreSQL - NOT NULL Constraint</h3></summary>
 The NOT NULL constraint in PostgreSQL ensures that a column always contains a value and cannot store NULL.
 
 - Enforce mandatory fields in a table.
@@ -1141,14 +1077,14 @@ ALTER COLUMN EntityName SET NOT NULL;
 ```
 </details>
 
-<details> <summary><h3 id="joins">JOINS</h3></summary>
+<details> <summary><h3>JOINS</h3></summary>
 PostgreSQL JOIN combines rows from two or more tables based on a related column. It helps in:
 
 - Matching records using common columns.
 - Simplifying data retrieval from relational databases.
 - Creating meaningful result sets by combining information from different tables.
 <details>
-<summary><h5 id="types-of-joins">Types of Joins </h5></summary>
+<summary><h5>Types of Joins </h5></summary>
 1. INNER JOIN
 - Retrieving only matching records from both tables.
 - Combining related data using a common column.
@@ -1211,7 +1147,7 @@ The SELF JOIN in PostgreSQL is a regular join where a table is joined with itsel
 
 <details>
 <details>
-<summary><h5 id="5-schema"> 5. SCHEMA </h5></summary>
+<summary><h5> 5. SCHEMA </h5></summary>
 A PostgreSQL schema is a logical container that organizes database objects such as tables, views, indexes, functions and sequences within a database. It helps group related objects and manage them efficiently.
 
 - Stores related database objects in a single namespace.
@@ -1225,7 +1161,7 @@ A PostgreSQL schema is a logical container that organizes database objects such 
 </details>
 
 <details>
-<summary><h5 id="1-create-schema"> 1. CREATE SCHEMA </h5></summary>
+<summary><h5> 1. CREATE SCHEMA </h5></summary>
 The CREATE SCHEMA statement in PostgreSQL is used to create a new schema within a database. It provides a logical container for organizing database objects and managing them efficiently.
 
 Creates a new schema in the current database.
@@ -1237,7 +1173,7 @@ D. Create a Schema with AUTHORIZATION<br>
 </details>
 
 <details>
-<summary><h5 id="2-drop-schema"> 2. DROP SCHEMA </h5></summary>
+<summary><h5> 2. DROP SCHEMA </h5></summary>
 The DROP SCHEMA statement in PostgreSQL is used to remove an existing schema from a database. A schema can only be dropped if it is empty unless the CASCADE option is used, which removes the schema along with all the objects it contains. The DROP SCHEMA statement allows users to:
 
 - Delete an empty schema using the default behavior.
@@ -1250,7 +1186,7 @@ D. Drop a Schema Using RESTRICT<br>
 </details>
 
 <details>
-<summary><h5 id="3-alter-schema"> 3. ALTER SCHEMA </h5></summary>
+<summary><h5> 3. ALTER SCHEMA </h5></summary>
 The ALTER SCHEMA statement in PostgreSQL is used to modify the properties of an existing schema. The ALTER SCHEMA statement allows users to:
 
 - Rename an existing schema.
@@ -1265,53 +1201,52 @@ D. Create a Table in the Renamed Schema<br>
 </details>
 </details>
 
-<details>
-<summary><h3 id="functions">Functions</h3></summary>
+<summary><h3> Functions </h3></summary>
 PostgreSQL allows developers to create user-defined functions to encapsulate reusable logic, making database operations more efficient and modular. The CREATE FUNCTION statement is used to define a new function, supporting various procedural languages, with plpgsql being the most commonly used in PostgreSQL.
 
-<h4 id="function-overloading">Function Overloading</h4>
+<summary><h5> Function Overloading </h5></summary>
 Function overloading occurs when more than one function shares the same name but has different parameters. PostgreSQL supports this feature, allowing you to define multiple versions of a function that can handle different types of input. This is particularly useful when you need to perform similar operations with varying inputs.
 
 
-<h4 id="drop-function">Drop Function</h4>
-<h4 id="max-function">MAX Function</h4>
+<h5> Drop Function </h5>
+<summary><h5> MAX Function </h5></summary>
 The MAX() function in PostgreSQL returns the highest value from a column. It can be used with numeric, date and text data types. MAX() ignores NULL values.
 
 - Retrieve the latest date or maximum text value.
 - Use with GROUP BY to find the maximum value for each group.
 
-<h4 id="min-function">MIN Function</h4>
+<summary><h5> MIN Function </h5></summary>
 MIN() function in PostgreSQL is an aggregate function that returns the smallest value from a set of values in a column. It can be used with numeric, date and text data types and is commonly used with the GROUP BY clause.
 
 - Retrieve the earliest date from a dataset.
 - Determine the minimum value for each group.
 - Summarize data using aggregate queries.
 
-<h4 id="sum-function">SUM Function</h4>
+<summary><h5> SUM Function </h5></summary>
 The SUM() function in PostgreSQL returns the total of all non-NULL values in a numeric column. It is commonly used to calculate totals for numeric data.
 
 - Calculate the total value of a numeric column.
 - Find the sum of values for specific groups using GROUP BY.
 - Generate summary reports from numeric data.
 
-<h4 id="count-function">COUNT Function</h4>
+<summary><h5> COUNT Function </h5></summary>
 The COUNT() function in PostgreSQL is an aggregate function that returns the number of rows or non-NULL values in a column. It is commonly used to count records in a table and can be combined with clauses such as WHERE, GROUP BY and HAVING. The COUNT() function helps users to:
 
 - Count the total number of rows in a table.
 - Count records that satisfy a specific condition.
 - Use with GROUP BY and HAVING to summarize data.
 
-<h4 id="extract-function">EXTRACT Function</h4>
+<summary><h5> EXTRACT Function </h5></summary>
 PostgreSQL EXTRACT() function retrieves a specific part of a date, time or timestamp value, such as the year, month, day, hour or minute. It is commonly used for date and time analysis in SQL queries. Supports filtering, grouping and analyzing date and time data in SQL queries.
 
-<h4 id="replace-function">REPLACE Function</h4>
+<summary><h5> REPLACE Function </h5></summary>
 REPLACE() function in PostgreSQL replaces all occurrences of a specified substring within a string with another substring.
 
 - Modify text values without changing the original data.
 - Clean and format string data.
 - Update repeated text efficiently.
 
-<h4 id="block-structure">Block Structure</h4>
+<summary><h5> Block Structure </h5></summary>
 A block in PostgreSQL is the basic unit of a PL/pgSQL program. It contains declarations, executable statements and optional exception handling. Blocks are commonly used in anonymous blocks, functions, procedures and triggers.
 
 - Organize PostgreSQL code into logical sections.
@@ -1323,7 +1258,7 @@ A block in PostgreSQL is the basic unit of a PL/pgSQL program. It contains decla
 2. Block with Variables and Calculations
 3. Block with Exception Handling
 
-<h4 id="variable">Variable</h4>
+<summary><h5> Variable </h5></summary>
 Variables in PostgreSQL are used to store and manage data temporarily within a block. They support different data types and make database programs more flexible and efficient.
 
 - Declare and initialize values.
@@ -1335,11 +1270,8 @@ Variables in PostgreSQL are used to store and manage data temporarily within a b
 2. Assign a Value to a Variable
 3. Copy a Data Type Using %TYPE
 4. Variables in Nested Blocks
-</details>
 
-<details>
-<summary><h3 id="procedures">Procedures</h3></summary>
-<h4 id="stored-procedures">Stored Procedures</h4>
+<summary><h5> Store Procedures </h5></summary>
 A stored procedure in PostgreSQL is a database object that contains a set of SQL and procedural statements stored in the database. Stored procedures are executed using the CALL statement and can accept parameters, perform calculations, and execute SQL statements.
 
 - Reuse SQL logic across multiple operations.
@@ -1349,11 +1281,8 @@ A stored procedure in PostgreSQL is a database object that contains a set of SQL
 1. Create a Simple Stored Procedure
 2. Execute a Stored Procedure
 3. Stored Procedure with Parameters
-</details>
 
-<details>
-<summary><h3 id="triggers">Triggers</h3></summary>
-<h4 id="create-trigger">CREATE TRIGGER</h4>
+<summary><h5> CREATE Procedure </h5></summary>
 Triggers in PostgreSQL are powerful tools that allow you to automate actions in your database whenever certain events occur, like inserting, updating, or deleting data. From this article, we will better understand the CREATE TRIGGER Statement in PostgreSQL.
 
 Steps to create:
@@ -1361,14 +1290,14 @@ Steps to create:
 - First, create a trigger function using the CREATE FUNCTION statement.
 - Second, bind the trigger function to a table using the CREATE TRIGGER statement.
 
-<h4 id="drop-trigger">DROP Trigger</h4>
+<summary><h5> DROP Trigger </h5></summary>
 The DROP TRIGGER statement in PostgreSQL is essential for managing database triggers effectively. Triggers in PostgreSQL are database callbacks that automatically execute functions in response to certain events, such as INSERT, UPDATE, or DELETE. DROP TRIGGER provides database administrators and developers with control over the behavior of tables, allowing them to remove unnecessary or outdated triggers, and ensuring efficient database management.
 
 1. Creating a Function
 2. Creating a Trigger
 3. Dropping the Trigger
 
-<h4 id="disabling-a-trigger">Disabling a Trigger</h4>
+<summary><h5> Disabling a Trigger </h5></summary>
 Triggers in PostgreSQL are powerful tools that automatically execute predefined functions whenever specific events like INSERT, UPDATE, or DELETE occur on a table. However, there are times when you may need to temporarily disable a trigger, such as during bulk inserts, data migrations, or testing phases.
 
 1. Creating a Sample Table
@@ -1376,13 +1305,10 @@ Triggers in PostgreSQL are powerful tools that automatically execute predefined 
 3. Creating a Trigger
 4. Disabling the Trigger
 
-<h4 id="enabling-a-trigger">Enabling a Trigger</h4>
+<summary><h5> Enabling a Trigger </h5></summary>
 A PostgreSQL trigger is a function that is automatically invoked whenever a specified event occurs on a table, such as an insert, update, or delete operation. Triggers are powerful tools for enforcing business rules, maintaining data integrity, and automating system tasks. PostgreSQL provides the option to enable or disable triggers as needed. When a trigger is disabled, it does not fire during the triggering event. To ensure a trigger fires, it must be enabled.
-</details>
 
-<details>
-<summary><h3 id="indexes">Indexes</h3></summary>
-<summary><h5 id="create-index"> CREATE INDEX </h5></summary>
+<summary><h5> CREATE INDEX </h5></summary>
 The CREATE INDEX statement in PostgreSQL is used to create an index on one or more columns of a table. Indexes improve the speed of data retrieval operations, especially for queries that frequently use the WHERE, JOIN or ORDER BY clauses.
 
 - Improve query performance and Speed up data retrieval.
@@ -1392,7 +1318,7 @@ The CREATE INDEX statement in PostgreSQL is used to create an index on one or mo
 1. Create an Index on single Column.
 2. Create an Index on multiple Column.
 
-<summary><h5 id="list-indexes"> List Indexes </h5></summary>
+<summary><h5> List Indexes </h5></summary>
 Indexes in PostgreSQL are crucial for optimizing query performance, helping speed up data retrieval by allowing faster access to rows in a table. PostgreSQL does not provide a direct SHOW INDEXES command like some other databases; however, you can use the pg_indexes view and the psql command line to list and manage indexes effectively.
 
 1. Using 'pg_indexes' view
@@ -1403,7 +1329,7 @@ B. Listing Indexes for a Specific Table
 A. Viewing Indexes for 'customer' Table
 B. Viewing Indexes for 'film' Table
 
-<summary><h5 id="unique-index"> UNIQUE Index </h5></summary>
+<summary><h5> UNIQUE Index </h5></summary>
 UNIQUE index in PostgreSQL ensures that all values in the indexed column (or combination of columns) are unique.
 
 - Prevent duplicate values in a column.
@@ -1413,4 +1339,5 @@ UNIQUE index in PostgreSQL ensures that all values in the indexed column (or com
 1. Create a UNIQUE Index on a Single Column
 2. Create a UNIQUE Index on Multiple Columns
 3. Insert a Duplicate Value
+</details>
 </details>
