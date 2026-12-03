@@ -57,81 +57,93 @@ print(df)
 ```
 </details>
 
-  <details>
-  <summary><h3>4. Reading File(CSV, JSON)</h3></summary>
-    ```
-    df = pd.read_csv("netflix_titles.csv")
-    df = pd.read_json("netflix_titles.json")
-    ```
+<details> <summary><strong>4. Reading and Writing Files (CSV, JSON)</strong></summary>
 
-  </details>
+Pandas provides built-in functions to read data from CSV and JSON files and save DataFrames into these formats.
 
-  <details>
-  <summary><h3>5. Data Selection and Indexing</h3></summary>
-    1. Selecting Columns<br>
+### 1. Reading CSV File
+
+```python
+df = pd.read_csv("netflix_titles.csv")
+print(df)
+```
+
+### 2. Reading JSON File
+
+```python
+df = pd.read_json("netflix_titles.json")
+print(df)
+```
+
+</details>
+
+
+<details><summary><h3>5. Data Selection and Indexing</h3></summary>
+  
+### 1. Selecting Columns
     ```
     print(df[['title', 'type', 'release_year']])
     ```
 
-    2. Select 5 Rows<br>
+### 2. Select 5 Rows<br>
     iloc: Integer-position based selection
     ```
     print(df.iloc[0:5])
     ```
 
-    3. Select row using index<br>
+### 3. Select row using index<br>
     loc: Label based selection
     ```
     print(df.loc[0])
     ```
 
-    4. Based on particular condition<br>
+### 4. Based on particular condition<br>
     ```
     print(df[df['release_year'] > 2020])
     ```
 
-    5. Selecting a multiple condition<br>
+### 5. Selecting a multiple condition<br>
     ```
     print(df[(df['type'] == 'Movie') & (df['release_year'] > 2020)])
     ```
   </details>
 
-  <details>
-  <summary><h3>6. Data Cleaning</h3></summary>
-    Data cleaning is an essential step in data preprocessing to ensure accuracy and consistency. 
-    1. Checking Null Values
+<details><summary><h3>6. Data Cleaning</h3></summary>
+    Data cleaning is an essential step in data preprocessing to ensure accuracy and consistency.
+  
+### 1. Checking Null Values
     ```
     df.isnull().sum()
     ```
 
-    2. Fill Missing Values
+### 2. Fill Missing Values
     ```
     df['director'] = df['director'].fillna('Unknown')
     df['cast'] = df['cast'].fillna('Unknown')
     df['country'] = df['country'].fillna('Unknown')
     ```
 
-    3. Remove Duplicate Values
+### 3. Remove Duplicate Values
     ```
     df = df.drop_duplicates()
     ```
 
-    4. Rename Columns
+### 4. Rename Columns
     ```
     df.rename(columns={'show_id': 'ID'}, inplace=True)
     ```
 
   </details>
 
-  <details>
-  <summary><h3>7. Data Filtering and Sorting</h3></summary>
-    1. Filters Condition
+  <details><summary><h3>7. Data Filtering and Sorting</h3></summary>
+    
+### 1. Filters Condition
     ```
     print(df[df['type'] == 'Movie'])
     print(df[df['type'] == 'TV Show'])
     ```
 
-    2. Sort Condition
+### 2. Sort Condition
     ```
     print(df.sort_values('release_year'))
     print(df.sort_values('title')) (It will sort alphabetically)
@@ -141,10 +153,37 @@ print(df)
 
   <details>
   <summary><h3>8. Grouping and Aggregation</h3></summary>
+
+### 1. Group by Type
+    ```
+    df.groupby('type').size()
+    ```
+
+### 2. Count Movies and TV Shows
+    ```
+    df['type'].value_counts()
+    ```
+
+### 3. Count Titles by Rating
+    ```
+    df.groupby('rating').size()
+    ```
   </details>
 
-  <details>
-  <summary><h3>9. Data Analysis and Visualization</h3></summary>
+<details><summary><h3>9. Data Analysis and Visualization</h3></summary>
+Pandas are the most popular python library that is used for data analysis. It provides highly optimized performance with back-end source code purely written in C or Python. 
+
+### 1. Count Movies and TV Shows
+```
+df['type'].value_counts().plot(kind='bar', title='Movies vs TV Shows')
+```
+
+### 2. Rating Distribution
+```
+df['rating'].value_counts().plot(
+    kind='bar',
+    title='Netflix Ratings Distribution'
+)
+```
   </details>
-  <summary><h3></h3></summary>
 </details>
