@@ -1078,188 +1078,203 @@ ALTER COLUMN EntityName SET NOT NULL;
 ```
 </details>
 
-<details> <summary><h3>JOINS</h3></summary>
-PostgreSQL JOIN combines rows from two or more tables based on a related column. It helps in:
+# PostgreSQL
+
+## Joins
+
+A PostgreSQL `JOIN` combines rows from two or more tables based on a related column.
+
+It helps in:
 
 - Matching records using common columns.
 - Simplifying data retrieval from relational databases.
 - Creating meaningful result sets by combining information from different tables.
-<details>
-<summary><h5>Types of Joins </h5></summary>
-1. INNER JOIN
-- Retrieving only matching records from both tables.
-- Combining related data using a common column.
-- Excluding rows without matching values.
-- Maintaining accurate relationships between tables.
 
-2. LEFT JOIN - LEFT JOIN returns all rows from the left table and matching rows from the right table. It helps in:
-- Returning all records from the left table.
-- Displaying matching records from the right table.
-- Showing NULL values when no matching record exists.
-- Retrieving complete data from the left table.
+### Types of Joins
 
-3. RIGHT JOIN - RIGHT JOIN returns all rows from the right table and the matching rows from the left table. It helps in:
-- Returning all records from the right table.
-- Displaying matching records from the left table.
-- Showing NULL values where no match exists.
-- Retrieving complete data from the right table.
+#### INNER JOIN
 
-4. FULL JOIN - FULL JOIN combines the results of both LEFT JOIN and RIGHT JOIN. It helps in:
-- Returning all rows from both tables.
-- Displaying matching records from both tables.
-- Showing NULL values where no match exists.
-- Retrieving complete information from both tables.
+Retrieves only matching records from both tables.
 
-5. NATURAL JOIN - NATURAL JOIN automatically joins two tables based on columns having the same name and compatible data types. It returns only the rows where the common column values match.
-- Automatically joining tables using common column names.
-- Returning matching rows from both tables.
-- Displaying the common column only once in the result.
-- Reducing the need to specify the join condition explicitly.
-</details>
+- Combines related data using a common column.
+- Excludes rows without matching values.
+- Maintains accurate relationships between tables.
 
-<details>
-<h5> 2. INNER JOIN </h5>
-The INNER JOIN in PostgreSQL returns only the rows that have matching values in both tables based on a common column.
+#### LEFT JOIN
 
-- Retrieve related information from multiple tables.
-- Filter out rows without matching values.
-- Produce combined results for analysis and reporting.
-</details>
+Returns all rows from the left table and matching rows from the right table.
 
-<details>
-<h5> 3. FULL OUTER JOIN </h5>
-The PostgreSQL FULL OUTER JOIN combines rows from two tables based on a common column.
+- Returns all records from the left table.
+- Displays matching records from the right table.
+- Shows `NULL` values when no matching record exists.
+- Retrieves complete data from the left table.
+
+#### RIGHT JOIN
+
+Returns all rows from the right table and matching rows from the left table.
+
+- Returns all records from the right table.
+- Displays matching records from the left table.
+- Shows `NULL` values where no match exists.
+- Retrieves complete data from the right table.
+
+#### FULL OUTER JOIN
+
+Combines the results of `LEFT JOIN` and `RIGHT JOIN`.
+
+- Returns all rows from both tables.
+- Displays matching records from both tables.
+- Shows `NULL` values where no match exists.
+- Retrieves complete information from both tables.
+
+#### NATURAL JOIN
+
+Automatically joins two tables based on columns that have the same name and compatible data types. It returns rows where the common column values match.
+
+- Automatically joins tables using common column names.
+- Returns matching rows from both tables.
+- Displays the common column only once in the result.
+- Reduces the need to specify the join condition explicitly.
+
+### Other Join Concepts
+
+#### INNER JOIN
+
+The `INNER JOIN` in PostgreSQL returns only the rows that have matching values in both tables based on a common column.
+
+- Retrieves related information from multiple tables.
+- Filters out rows without matching values.
+- Produces combined results for analysis and reporting.
+
+#### FULL OUTER JOIN
+
+The PostgreSQL `FULL OUTER JOIN` combines rows from two tables based on a common column.
 
 - Returns all records from both tables.
-- Displays NULL for unmatched rows.
+- Displays `NULL` for unmatched rows.
 - Combines matching records into a single result.
-</details>
 
-<details>
-<h5> 4. SELF JOIN </h5>
-The SELF JOIN in PostgreSQL is a regular join where a table is joined with itself. It is commonly used when rows within the same table are related to each other, such as employees and their managers or products and their parent products. The SELF JOIN helps in:
+#### SELF JOIN
 
-- Joining a table with itself.
-- Retrieving related records from the same table.
-- Comparing rows within a single table.
-- Representing hierarchical relationships such as employees and managers.
-</details>
-</details>
+A `SELF JOIN` is a regular join in which a table is joined with itself. It is commonly used when rows within the same table are related to each other, such as employees and their managers or products and their parent products.
 
-<details>
-<details>
-<summary><h5> 5. SCHEMA </h5></summary>
-A PostgreSQL schema is a logical container that organizes database objects such as tables, views, indexes, functions and sequences within a database. It helps group related objects and manage them efficiently.
+- Joins a table with itself.
+- Retrieves related records from the same table.
+- Compares rows within a single table.
+- Represents hierarchical relationships, such as employees and managers.
+
+---
+
+## Schema
+
+A PostgreSQL schema is a logical container that organizes database objects such as tables, views, indexes, functions, and sequences within a database. It helps group related objects and manage them efficiently.
 
 - Stores related database objects in a single namespace.
 - Enables better control over user access and permissions.
 
+### Schema Operations
 
-1. Create a Schema
-2. Create a Table in a Schema
-3. Retrieve Data from a Schema Table
-4. Drop a Schema
-</details>
+- Create a schema.
+- Create a table in a schema.
+- Retrieve data from a schema table.
+- Drop a schema.
 
-<details>
-<summary><h5> 1. CREATE SCHEMA </h5></summary>
-The CREATE SCHEMA statement in PostgreSQL is used to create a new schema within a database. It provides a logical container for organizing database objects and managing them efficiently.
+### CREATE SCHEMA
 
-Creates a new schema in the current database.
-Groups related database objects under a single namespace.
-A. Create a New Schema<br> 
-B. Create a Table Inside a Schema<br>
-C. Retrieve Data from a Schema Table<br>
-D. Create a Schema with AUTHORIZATION<br>
-</details>
+The `CREATE SCHEMA` statement in PostgreSQL is used to create a new schema within a database. It provides a logical container for organizing database objects and managing them efficiently.
 
-<details>
-<summary><h5> 2. DROP SCHEMA </h5></summary>
-The DROP SCHEMA statement in PostgreSQL is used to remove an existing schema from a database. A schema can only be dropped if it is empty unless the CASCADE option is used, which removes the schema along with all the objects it contains. The DROP SCHEMA statement allows users to:
+- Creates a new schema in the current database.
+- Groups related database objects under a single namespace.
 
-- Delete an empty schema using the default behavior.
-- Remove a schema and all dependent objects using CASCADE.
-- Prevent accidental deletion of dependent objects using RESTRICT.
-A. Drop an Empty Schema<br>
-B. Drop a Non-Empty Schema<br>
-C. Drop a Schema Using CASCADE<br>
-D. Drop a Schema Using RESTRICT<br>
-</details>
+### DROP SCHEMA
 
-<details>
-<summary><h5> 3. ALTER SCHEMA </h5></summary>
-The ALTER SCHEMA statement in PostgreSQL is used to modify the properties of an existing schema. The ALTER SCHEMA statement allows users to:
+The `DROP SCHEMA` statement in PostgreSQL is used to remove an existing schema from a database. A schema can only be dropped if it is empty, unless the `CASCADE` option is used, which removes the schema along with all the objects it contains.
 
-- Rename an existing schema.
-- Change the ownership of a schema.
-- Manage schema properties without affecting its objects.
-- Simplify database administration and maintenance.
+- Deletes an empty schema using the default behavior.
+- Removes a schema and all dependent objects using `CASCADE`.
+- Prevents accidental deletion of dependent objects using `RESTRICT`.
 
-A. Rename a Schema<br>
-B. Verify the Renamed Schema<br>
-C. Change the Schema Owner<br>
-D. Create a Table in the Renamed Schema<br>
-</details>
-</details>
-<details>
-<summary><h3> Functions </h3></summary>
-PostgreSQL allows developers to create user-defined functions to encapsulate reusable logic, making database operations more efficient and modular. The CREATE FUNCTION statement is used to define a new function, supporting various procedural languages, with plpgsql being the most commonly used in PostgreSQL.
+### ALTER SCHEMA
 
-<summary><h5> Function Overloading </h5></summary>
-Function overloading occurs when more than one function shares the same name but has different parameters. PostgreSQL supports this feature, allowing you to define multiple versions of a function that can handle different types of input. This is particularly useful when you need to perform similar operations with varying inputs.
+The `ALTER SCHEMA` statement in PostgreSQL is used to modify the properties of an existing schema.
 
+- Renames an existing schema.
+- Changes the ownership of a schema.
+- Manages schema properties without affecting its objects.
+- Simplifies database administration and maintenance.
 
-<h5> Drop Function </h5>
-<summary><h5> MAX Function </h5></summary>
-The MAX() function in PostgreSQL returns the highest value from a column. It can be used with numeric, date and text data types. MAX() ignores NULL values.
+## 3. Functions
 
-- Retrieve the latest date or maximum text value.
-- Use with GROUP BY to find the maximum value for each group.
+PostgreSQL allows developers to create user-defined functions to encapsulate reusable logic, making database operations more efficient and modular. The `CREATE FUNCTION` statement is used to define a new function. It supports various procedural languages, with PL/pgSQL being the most commonly used in PostgreSQL.
 
-<summary><h5> MIN Function </h5></summary>
-MIN() function in PostgreSQL is an aggregate function that returns the smallest value from a set of values in a column. It can be used with numeric, date and text data types and is commonly used with the GROUP BY clause.
+### Function Overloading
 
-- Retrieve the earliest date from a dataset.
-- Determine the minimum value for each group.
-- Summarize data using aggregate queries.
+Function overloading occurs when more than one function shares the same name but has different parameters. PostgreSQL supports this feature, allowing you to define multiple versions of a function that can handle different types of input.
 
-<summary><h5> SUM Function </h5></summary>
-The SUM() function in PostgreSQL returns the total of all non-NULL values in a numeric column. It is commonly used to calculate totals for numeric data.
+This is useful when you need to perform similar operations with varying inputs.
 
-- Calculate the total value of a numeric column.
-- Find the sum of values for specific groups using GROUP BY.
-- Generate summary reports from numeric data.
+### DROP FUNCTION
 
-<summary><h5> COUNT Function </h5></summary>
-The COUNT() function in PostgreSQL is an aggregate function that returns the number of rows or non-NULL values in a column. It is commonly used to count records in a table and can be combined with clauses such as WHERE, GROUP BY and HAVING. The COUNT() function helps users to:
+Use `DROP FUNCTION` to remove an existing user-defined function from the database.
 
-- Count the total number of rows in a table.
-- Count records that satisfy a specific condition.
-- Use with GROUP BY and HAVING to summarize data.
+### MAX() Function
 
-<summary><h5> EXTRACT Function </h5></summary>
-PostgreSQL EXTRACT() function retrieves a specific part of a date, time or timestamp value, such as the year, month, day, hour or minute. It is commonly used for date and time analysis in SQL queries. Supports filtering, grouping and analyzing date and time data in SQL queries.
+The `MAX()` function in PostgreSQL returns the highest value from a column. It can be used with numeric, date, and text data types. `MAX()` ignores `NULL` values.
 
-<summary><h5> REPLACE Function </h5></summary>
-REPLACE() function in PostgreSQL replaces all occurrences of a specified substring within a string with another substring.
+- Retrieves the latest date or maximum text value.
+- Works with `GROUP BY` to find the maximum value for each group.
 
-- Modify text values without changing the original data.
-- Clean and format string data.
-- Update repeated text efficiently.
+### MIN() Function
 
-<summary><h5> Block Structure </h5></summary>
-A block in PostgreSQL is the basic unit of a PL/pgSQL program. It contains declarations, executable statements and optional exception handling. Blocks are commonly used in anonymous blocks, functions, procedures and triggers.
+The `MIN()` function is an aggregate function that returns the smallest value from a set of values in a column. It can be used with numeric, date, and text data types and is commonly used with the `GROUP BY` clause.
 
-- Organize PostgreSQL code into logical sections.
-- Declare variables and constants within a block.
-- Execute multiple statements together.
-- Handle runtime errors using exception blocks.
+- Retrieves the earliest date from a dataset.
+- Determines the minimum value for each group.
+- Summarizes data using aggregate queries.
 
-1. Basic Block Structure
-2. Block with Variables and Calculations
-3. Block with Exception Handling
+### SUM() Function
 
-<summary><h5> Variable </h5></summary>
+The `SUM()` function in PostgreSQL returns the total of all non-`NULL` values in a numeric column.
+
+- Calculates the total value of a numeric column.
+- Finds the sum of values for specific groups using `GROUP BY`.
+- Generates summary reports from numeric data.
+
+### COUNT() Function
+
+The `COUNT()` function is an aggregate function that returns the number of rows or non-`NULL` values in a column. It can be combined with clauses such as `WHERE`, `GROUP BY`, and `HAVING`.
+
+- Counts the total number of rows in a table.
+- Counts records that satisfy a specific condition.
+- Uses `GROUP BY` and `HAVING` to summarize data.
+
+### EXTRACT() Function
+
+The `EXTRACT()` function retrieves a specific part of a date, time, or timestamp value, such as the year, month, day, hour, or minute.
+
+It is commonly used for date and time analysis, filtering, and grouping in SQL queries.
+
+### REPLACE() Function
+
+The `REPLACE()` function replaces all occurrences of a specified substring within a string with another substring.
+
+- Modifies text values without changing the original data.
+- Cleans and formats string data.
+- Updates repeated text efficiently.
+
+---
+
+## PL/pgSQL Block Structure
+
+A block in PostgreSQL is the basic unit of a PL/pgSQL program. It contains declarations, executable statements, and optional exception handling. Blocks are commonly used in anonymous blocks, functions, procedures, and triggers.
+
+- Organizes PostgreSQL code into logical sections.
+- Declares variables and constants within a block.
+- Executes multiple statements together.
+- Handles runtime errors using exception blocks.
+
+### Variables
+
 Variables in PostgreSQL are used to store and manage data temporarily within a block. They support different data types and make database programs more flexible and efficient.
 
 - Declare and initialize values.
@@ -1267,79 +1282,73 @@ Variables in PostgreSQL are used to store and manage data temporarily within a b
 - Perform calculations and data manipulation.
 - Write cleaner and more maintainable code.
 
-1. Declare and Initialize Variables
-2. Assign a Value to a Variable
-3. Copy a Data Type Using %TYPE
-4. Variables in Nested Blocks
+## Stored Procedures
 
-<summary><h5> Store Procedures </h5></summary>
-A stored procedure in PostgreSQL is a database object that contains a set of SQL and procedural statements stored in the database. Stored procedures are executed using the CALL statement and can accept parameters, perform calculations, and execute SQL statements.
+A stored procedure in PostgreSQL is a database object that contains a set of SQL and procedural statements stored in the database. Stored procedures are executed using the `CALL` statement and can accept parameters, perform calculations, and execute SQL statements.
 
-- Reuse SQL logic across multiple operations.
-- Automate repetitive database tasks.
-- Organize complex database logic into reusable units.
+- Reuses SQL logic across multiple operations.
+- Automates repetitive database tasks.
+- Organizes complex database logic into reusable units.
 
-1. Create a Simple Stored Procedure
-2. Execute a Stored Procedure
-3. Stored Procedure with Parameters
+**Topics covered:**
 
-<summary><h5> CREATE Procedure </h5></summary>
-Triggers in PostgreSQL are powerful tools that allow you to automate actions in your database whenever certain events occur, like inserting, updating, or deleting data. From this article, we will better understand the CREATE TRIGGER Statement in PostgreSQL.
+- Create a simple stored procedure.
+- Execute a stored procedure.
+- Create a stored procedure with parameters.
 
-Steps to create:
+---
 
-- First, create a trigger function using the CREATE FUNCTION statement.
-- Second, bind the trigger function to a table using the CREATE TRIGGER statement.
+## Triggers
 
-<summary><h5> DROP Trigger </h5></summary>
-The DROP TRIGGER statement in PostgreSQL is essential for managing database triggers effectively. Triggers in PostgreSQL are database callbacks that automatically execute functions in response to certain events, such as INSERT, UPDATE, or DELETE. DROP TRIGGER provides database administrators and developers with control over the behavior of tables, allowing them to remove unnecessary or outdated triggers, and ensuring efficient database management.
+Triggers in PostgreSQL automate actions in a database whenever certain events occur, such as inserting, updating, or deleting data.
 
-1. Creating a Function
-2. Creating a Trigger
-3. Dropping the Trigger
+To create a trigger:
 
-<summary><h5> Disabling a Trigger </h5></summary>
-Triggers in PostgreSQL are powerful tools that automatically execute predefined functions whenever specific events like INSERT, UPDATE, or DELETE occur on a table. However, there are times when you may need to temporarily disable a trigger, such as during bulk inserts, data migrations, or testing phases.
+- Create a trigger function using the `CREATE FUNCTION` statement.
+- Bind the trigger function to a table using the `CREATE TRIGGER` statement.
 
-1. Creating a Sample Table
-2. Creating a Trigger Function
-3. Creating a Trigger
-4. Disabling the Trigger
+### DROP TRIGGER
 
-<summary><h5> Enabling a Trigger </h5></summary>
-A PostgreSQL trigger is a function that is automatically invoked whenever a specified event occurs on a table, such as an insert, update, or delete operation. Triggers are powerful tools for enforcing business rules, maintaining data integrity, and automating system tasks. PostgreSQL provides the option to enable or disable triggers as needed. When a trigger is disabled, it does not fire during the triggering event. To ensure a trigger fires, it must be enabled.
+The `DROP TRIGGER` statement removes an existing trigger from a table. Triggers automatically execute functions in response to events such as `INSERT`, `UPDATE`, or `DELETE`.
 
-<summary><h5> CREATE INDEX </h5></summary>
-The CREATE INDEX statement in PostgreSQL is used to create an index on one or more columns of a table. Indexes improve the speed of data retrieval operations, especially for queries that frequently use the WHERE, JOIN or ORDER BY clauses.
+### Disabling a Trigger
 
-- Improve query performance and Speed up data retrieval.
-- Optimize searches on frequently used columns.
-- Enhance the performance of sorting and join operations.
+A trigger may need to be temporarily disabled during bulk inserts, data migrations, or testing.
 
-1. Create an Index on single Column.
-2. Create an Index on multiple Column.
+### Enabling a Trigger
 
-<summary><h5> List Indexes </h5></summary>
-Indexes in PostgreSQL are crucial for optimizing query performance, helping speed up data retrieval by allowing faster access to rows in a table. PostgreSQL does not provide a direct SHOW INDEXES command like some other databases; however, you can use the pg_indexes view and the psql command line to list and manage indexes effectively.
+A PostgreSQL trigger is automatically invoked when a specified event occurs on a table, such as an insert, update, or delete operation. When a trigger is disabled, it does not fire. It must be enabled again to resume its operation.
 
-1. Using 'pg_indexes' view
-A. Listing Indexes by Schema
-B. Listing Indexes for a Specific Table
+---
 
-2. Using psql command
-A. Viewing Indexes for 'customer' Table
-B. Viewing Indexes for 'film' Table
+## Indexes
 
-<summary><h5> UNIQUE Index </h5></summary>
-UNIQUE index in PostgreSQL ensures that all values in the indexed column (or combination of columns) are unique.
+The `CREATE INDEX` statement in PostgreSQL creates an index on one or more columns of a table. Indexes improve the speed of data retrieval, especially for queries that frequently use the `WHERE`, `JOIN`, or `ORDER BY` clauses.
 
-- Prevent duplicate values in a column.
-- Enforce data integrity and Improve query performance.
-- Create unique indexes on single or multiple columns.
+- Improves query performance and speeds up data retrieval.
+- Optimizes searches on frequently used columns.
+- Enhances the performance of sorting and join operations.
 
-1. Create a UNIQUE Index on a Single Column
-2. Create a UNIQUE Index on Multiple Columns
-3. Insert a Duplicate Value
-</details>
-</details>
-</details>
+### CREATE INDEX
+
+### List Indexes
+
+Indexes help optimize query performance by allowing faster access to rows in a table. PostgreSQL does not provide a direct `SHOW INDEXES` command like some other databases. However, you can use the `pg_indexes` view and the `psql` command line to list and manage indexes.
+
+**1. Using the `pg_indexes` view**
+
+- List indexes by schema.
+- List indexes for a specific table.
+
+**2. Using the `psql` command**
+
+- View indexes for the `customer` table.
+- View indexes for the `film` table.
+
+### UNIQUE Index
+
+A `UNIQUE` index in PostgreSQL ensures that all values in the indexed column, or combination of columns, are unique.
+
+- Prevents duplicate values in a column.
+- Enforces data integrity and can improve query performance.
+- Creates unique indexes on single or multiple columns.
