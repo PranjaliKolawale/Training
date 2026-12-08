@@ -6,47 +6,47 @@ Supports advanced SQL features, transactions, indexes, and stored procedures.
 Handles relational, JSON, array, and custom data types efficiently.
 Used by banking, e-commerce, healthcare, and enterprise applications to manage large volumes of data securely.
 
-<details><summary> <h5>Data Types of PostgreSQL </h5></summary>
+<details><summary> <h3>Data Types of PostgreSQL </h3></summary>
 | Category | Data Types | Description |
 |----------|------------|-------------|
-| Numeric Types | Integer, BIG INT, DECIMAL | Store numeric values |
-| Character Types |	VARCHAR, TEXT |	Store text and strings |
-| Date and Time Types |	DATE, TIMESTAMP | Store date and time values |
-| Boolean Type | Boolean | Store TRUE, FALSE or NULL |
-| JSON Types | JSON, JSONB | Store JSON documents |
+| `Numeric Types` | `Integer, BIG INT, DECIMAL` | `Store numeric values` |
+| `Character Types` |	`VARCHAR, TEXT` | `Store text and strings` |
+| `Date and Time Types` |	`DATE, TIMESTAMP` | `Store date and time values` |
+| `Boolean Type` | `Boolean` | `Store TRUE, FALSE or NULL` |
+| `JSON Types` | `JSON, JSONB` | `Store JSON documents` |
 </details>
 
 <details>
 <summary><h3>Working PostgreSQL</h3></summary>
-- Stores data in tables using a row-based structure.
-- Uses a relational model to manage and organize data.
-- Records transactions in write-ahead logs (WAL) for durability and recovery.
-- Employs Multi-Version concurrency control (MVCC) to handle concurrent transactions.
-- Ensures data cosistency, reliability and high performance.
+- Stores data in tables using a row-based structure.<br>
+- Uses a relational model to manage and organize data.<br>
+- Records transactions in write-ahead logs (WAL) for durability and recovery.<br>
+- Employs Multi-Version concurrency control (MVCC) to handle concurrent transactions.<br>
+- Ensures data cosistency, reliability and high performance.<br>
 </details>
 
 <details>
 <summary><h3>Why choose PostgreSQL over other SQL Databases.</h3></summary>
-- Open source and Free: PostgreSQL is completely free to use and has a strong developer community.
-- Advanced SQL Support: Supports complex queries, joins, subqueries, views stored procedures and triggers.
-- Acid Compliance: Ensure reliable and secure transactions with data integrity.
-- JSON Support: Can store and query JSON data efficiently, making it suitable for odern applications.
-- Extensible: User can create custom functions, data types and extensions.
-- High Performance: Optimized for handling large datasets and complex workloads.
-- Multi-Language Support: Works with popular programming languages such as Python, Java, C/C++, C#, Node.js, Go, Ruby, Perl and Tcl.
+- Open source and Free: PostgreSQL is completely free to use and has a strong developer community.<br>
+- Advanced SQL Support: Supports complex queries, joins, subqueries, views stored procedures and triggers.<br>
+- Acid Compliance: Ensure reliable and secure transactions with data integrity.<br>
+- JSON Support: Can store and query JSON data efficiently, making it suitable for odern applications.<br>
+- Extensible: User can create custom functions, data types and extensions.<br>
+- High Performance: Optimized for handling large datasets and complex workloads.<br>
+- Multi-Language Support: Works with popular programming languages such as Python, Java, C/C++, C#, Node.js, Go, Ruby, Perl and Tcl.<br>
 </details>
 
 <details>
 <summary><h3>Applications</h3></summary>
-- Enterprise Application: Used in large business system requiring realiability.
-- Data Analytics and Warehousing: Stores and processes large volumes of data for analysis.
-- Financial Systems: Supports Banking and Financial applications with strong transaction management.
-- Geographic Information Systems (GIS): Handles spatial and location-based data using PostGIS.
-- Web Applications: Powers dynamic websites and web services.
+- Enterprise Application: Used in large business system requiring realiability.<br>
+- Data Analytics and Warehousing: Stores and processes large volumes of data for analysis.<br>
+- Financial Systems: Supports Banking and Financial applications with strong transaction management.<br>
+- Geographic Information Systems (GIS): Handles spatial and location-based data using PostGIS.<br>
+- Web Applications: Powers dynamic websites and web services.<br>
 </details>
 
 <details>
-<summary><h3><PostgresSQL - Database/h3></summary>
+<summary><h3>PostgresSQL - Database</h3></summary>
 Creating a database in PostgreSQL allows users to store, organize and manage related data in a separate database environment.
 
 - Supports multiple databases on one server.
@@ -224,6 +224,7 @@ SELECT * FROM books ORDER BY price DESC;
 
 <details> 
 <summary><h3>PostgreSQL - ORDER BY Clause</h3></summary>
+
 ```
 CREATE TABLE Product (
     ProductID SERIAL PRIMARY KEY,
@@ -1200,7 +1201,7 @@ C. Change the Schema Owner<br>
 D. Create a Table in the Renamed Schema<br>
 </details>
 </details>
-
+<details>
 <summary><h3> Functions </h3></summary>
 PostgreSQL allows developers to create user-defined functions to encapsulate reusable logic, making database operations more efficient and modular. The CREATE FUNCTION statement is used to define a new function, supporting various procedural languages, with plpgsql being the most commonly used in PostgreSQL.
 
@@ -1339,5 +1340,6 @@ UNIQUE index in PostgreSQL ensures that all values in the indexed column (or com
 1. Create a UNIQUE Index on a Single Column
 2. Create a UNIQUE Index on Multiple Columns
 3. Insert a Duplicate Value
+</details>
 </details>
 </details>
